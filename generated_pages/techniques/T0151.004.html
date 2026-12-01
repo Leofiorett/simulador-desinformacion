@@ -1,0 +1,74 @@
+<!DOCTYPE html><html lang="es"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Técnica T0151.004: Plataforma de chat</title><link rel="stylesheet" href="../../assets/style.css"></head>
+<body data-depth="2">
+<nav class="topnav">
+<span class="brand">⚔️ SIMULADOR DE<em>Operaciones de Desinformación</em></span>
+<a  href="../../guia.html">📖 Guía paso a paso</a>
+<a  href="../../ejercicios.html">🎯 Ejercicios</a>
+<button class="searchbtn" onclick="openSearch()">🔍 Buscar <kbd>/</kbd></button>
+</nav>
+<div class="search-overlay" id="sover" hidden>
+  <div class="sbox"><input id="sinput" placeholder="Buscar técnicas, contramedidas, incidentes…" autocomplete="off">
+  <div id="sresults"></div></div>
+</div>
+<main class="wrap"><div class="crumb"><a href="../../index.html">Inicio</a> › <a href="../../red.html">Rojo · Operaciones</a> › <span>T0151.004</span></div><header class="detail-head"><div><span class="badge" style="--c:#ff3b5c">T0151.004</span></div><h1>Plataforma de chat</h1></header><article class="content"><h1>Técnica T0151.004: Plataforma de chat</h1>
+<p><strong>Resumen</strong>:Ejemplos de plataformas de chat populares incluyen WhatsApp, WeChat, Telegram y Signal; Slack, Mattermost y Discord; Zoom, Ir a reunión y WebEx.<br><br>Las plataformas de chat permiten a los usuarios participar en chats de texto, audio o vídeo con otros usuarios de la plataforma.<br><br>Las diferentes plataformas de chat ofrecen a los usuarios diferentes capacidades. Los ejemplos incluyen mensajería directa, salas de chat, canales de transmisión de chat y servidores comunitarios de chat.<br><br>Algunas plataformas de chat permiten la comunicación cifrada entre los usuarios de la plataforma.</p>
+<p><strong>Táctica</strong>:TA07 Seleccionar canales y oportunidades<br><br><strong>Técnica madre</strong>T0151 Activo de alojamiento de comunidad digital</p>
+<table>
+<thead>
+<tr>
+<th>Técnica asociada</th>
+<th>Descripción</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<table>
+<thead>
+<tr>
+<th>Incidente</th>
+<th>Descripciones dadas para este incidente.</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="../../generated_pages/incidents/I00068.html">I00068 Intento de llamada de audio deepfake dirigida a un empleado de LastPass</a></td>
+<td><i>"Si bien los informes de [...] llamadas deepfake dirigidas a empresas privadas son afortunadamente todavía raros, el propio LastPass experimentó un intento de deepfake hoy que estamos compartiendo con la comunidad en general para ayudar a crear conciencia de que esta táctica se está extendiendo y que todas las empresas deben estar alerta. En nuestro caso, un empleado recibió una serie de llamadas, mensajes de texto y al menos un mensaje de voz con un audio deepfake de un actor de amenazas que se hacía pasar por nuestro CEO a través de WhatsApp. Como el intento de comunicación estaba fuera de los canales normales de comunicación empresarial y debido Ante la sospecha del empleado sobre la presencia de muchas de las características de un intento de ingeniería social (como la urgencia forzada), nuestro empleado ignoró correctamente los mensajes e informó el incidente a nuestro equipo de seguridad interno para que pudiéramos tomar medidas para mitigar la amenaza y crear conciencia sobre la táctica tanto interna como externamente".</i><br><br>En este ejemplo, los atacantes crearon una cuenta en WhatsApp que se hizo pasar por el CEO de lastpass (T0097.100: Persona individual, T0143.003: Persona suplantada, T0146: Activo de cuenta, T0151.004: Plataforma de chat, T0155.007: Canal de comunicación cifrado). Usaron este activo para apuntar a un empleado que usaba audio deepfake (T0088.001: Desarrollo de audio generado por IA (Deepfakes)).</td>
+</tr>
+<tr>
+<td><a href="../../generated_pages/incidents/I00084.html">I00084 Rusia convierte a sus diplomáticos en guerreros de la desinformación</a></td>
+<td><I>“El alcance [de las redes sociales rusas] no es el mismo que el de los medios estatales rusos, pero están tratando de recrear lo que habían hecho RT y Sputnik”, dijo un funcionario de la UE involucrado en el seguimiento de la desinformación rusa. "Es un esfuerzo coordinado que va más allá de las redes sociales e involucra sitios web específicos".<br><br> "Un elemento central de ese manual en línea más amplio es un canal de Telegram llamado Warfakes y un sitio web afiliado. Desde el comienzo del conflicto, ese canal de redes sociales ha reunido a más de 725.000 miembros y comparte repetidamente supuestas verificaciones de hechos destinadas a desacreditar las narrativas ucranianas, utilizando un lenguaje similar a los medios de verificación de datos de estilo occidental".</i><br><br> En este ejemplo, Se estableció el canal Telegram (T0151.004: Plataforma de chat, T0155.007: Canal de comunicación cifrado) que se presentó como una fuente de verificación de hechos (T0097.203: Persona de organización de verificación de hechos). <I>“El alcance [de las redes sociales rusas] no es el mismo que el de los medios estatales rusos, pero están tratando de recrear lo que RT y Sputnik habían hecho”, dijo un funcionario de la UE involucrado en el seguimiento de la desinformación rusa. "Es un esfuerzo coordinado que va más allá de las redes sociales e involucra sitios web específicos".<br><br> "Un elemento central de ese manual en línea más amplio es un canal de Telegram llamado Warfakes y un sitio web afiliado. Desde el comienzo del conflicto, ese canal de redes sociales ha reunido a más de 725.000 miembros y comparte repetidamente supuestas verificaciones de hechos destinadas a desacreditar las narrativas ucranianas, utilizando un lenguaje similar a los medios de verificación de datos de estilo occidental".</i><br><br> En este ejemplo, Se estableció el canal Telegram (T0151.004: Plataforma de chat, T0155.007: Canal de comunicación cifrado) que se presentó como una fuente de verificación de hechos (T0097.203: Persona de la organización de verificación de hechos).</td>
+</tr>
+<tr>
+<td><a href="../../generated_pages/incidents/I00113.html">I00113 Dentro del sombrío mundo de la desinformación por encargo en Kenia</a></td>
+<td>Los investigadores de Mozilla examinaron las operaciones de influencia dirigidas a ciudadanos kenianos en Twitter en 2021, proporcionando “una ventana sombría a la floreciente y oscura industria de los influencers de Twitter para contratación política aquí en Kenia” y dando una idea de la puesta en funcionamiento de las operaciones:<br><br><i>En nuestras entrevistas con uno de los influencers, nos informaron sobre las tácticas ágiles que utilizan para organizarse y evitar la detección. Por ejemplo, a la hora de realizar la campaña los influencers se añadirían a un grupo de Whatsapp. Aquí recibieron instrucciones sobre qué publicar, qué hashtags usar, con qué tweets interactuar y a quién dirigirse. Sincronizar los tweets también fue increíblemente importante para ellos. Es lo que les permite lograr su objetivo de convertirse en tendencia en Twitter y ganar amplificación.<br><br>[...]<br><br>Nos revelaron que quienes participan en el ejercicio reciben un pago aproximado de entre 10 y 15 dólares por participar en tres campañas por día. La ejecución de cada campaña implica tuitear sobre los hashtags del día hasta que aparecen en la sección de tendencias de Twitter. Además, algunas personas han logrado alcanzar el nivel de anticipo y ganar alrededor de $250 por mes. Su trabajo es asegurarse de que las campañas se ejecuten día a día con diferentes hashtags.</i><br><br>Se utilizó una cuenta M-PESA (T0148.002: Activo de cuenta bancaria, T0148.001: Plataforma de banca en línea) para pagar a los participantes de la campaña.<br><br>Los participantes se organizaron en grupos de WhatsApp (T0129.005: Coordinar en redes cifradas/cerradas, T0151.007: Chat Broadcast Group, T0151.004: Chat Platform), en el que planearon cómo hacer que el contenido de la campaña fuera tendencia en Twitter (T0121: Manipulate Platform Algorithm, T0151.008: Microblogging Platform).</td>
+</tr>
+<tr>
+<td><a href="../../generated_pages/incidents/I00122.html">I00122 La extrema derecha en discordia</a></td>
+<td>Discord es un ejemplo de T0151.004: Plataforma de chat, que permite a los usuarios crear su propio T0151.005: Servidor comunitario de chat. El Instituto para el Diálogo Estratégico (ISD) llevó a cabo una investigación sobre el uso de los servidores de Discord por parte de la extrema derecha:<br><br><i>Discord es un servicio gratuito al que se puede acceder a través de teléfonos y computadoras. Permite a los usuarios hablar entre sí en tiempo real a través de chat de voz, texto o video y surgió en 2015 como una plataforma diseñada para ayudar a los jugadores a comunicarse entre sí mientras juegan videojuegos. La popularidad de la plataforma ha aumentado en los últimos años y actualmente se estima que tiene 140 millones de usuarios activos mensuales.<br><br>Cualquier persona puede crear salas de chat (conocidas como servidores) en la plataforma y se utilizan para una variedad de propósitos que van mucho más allá de los juegos. Dichos propósitos incluyen la discusión de ideologías de extrema derecha y la planificación de actividades extremistas fuera de línea. Antes de la manifestación de extrema derecha Unite the Right en Charlottesville, Virginia, en agosto de 2017, los organizadores utilizaron Discord para planificar y promover eventos y publicaron esvásticas y elogiaron a Hitler en salas de chat con nombres como "Ejército Nacionalsocialista" y "Cámara de gas del Führer".</i><br><br>En este ejemplo, se utilizó un servidor de Discord para organizar la manifestación Unite the Right de Charlottesville de 2017. Las salas de chat del servidor se utilizaron para discutir diferentes temas relacionados con la manifestación (T0057: Organizar eventos, T0126.002: Facilitar logística o apoyo a la asistencia, T0151.004: Plataforma de chat, T0151.005: Servidor comunitario de chat, T0151.006: Sala de chat).<br><br><i>Otra actividad principal involucrada en los servidores analizados son las redadas contra otros servidores asociados con temas políticos. oponentes, y en particular aquellos que parecen ser pro-LGBTQ. Las redadas son un fenómeno en el que un pequeño grupo de usuarios se une a un servidor de Discord con el único propósito de enviar spam al host con mensajes y contenido ofensivos o incendiarios con el objetivo de molestar a los usuarios locales o hacer que Discord prohíba el servidor host. En dos servidores examinados aquí, el asalto era su función principal.<br><br>Entre los servidores dedicados a esta actividad, a menudo se creaban canales específicos para alojar enlaces a servidores que luego se animaba a los usuarios a atacar. Se anima a los usuarios a ser lo más ofensivos posible con el objetivo de molestar o enojar a los usuarios en el servidor atacado, y los canales a menudo tenían bancos de contenido de memes ofensivos y contenido para ser compartido en servidores atacados.<br><br>El uso de redadas demuestra la naturaleza gamificada de la actividad extremista en Discord, donde el uso de la plataforma y el acoso a los oponentes políticos se convierte en sí mismo en un tipo de videojuego de la vida real diseñado para fortalecer la afiliación dentro del grupo. Esto, combinado con la actividad extremista más amplia identificada en estos canales, sugiere que la actividad combativa de las redadas podría proporcionar un camino para que los más jóvenes se involucren más con la actividad extremista.</i><br><br>Los servidores de Discord fueron utilizados por miembros de la extrema derecha para coordinar el acoso de las comunidades objetivo (T0048: Acoso, T0049.005: Conduct Swarming, T0151.004: Plataforma de chat, T0151.005: Comunidad de chat Servidor).</td>
+</tr>
+</tbody>
+</table>
+<table>
+<thead>
+<tr>
+<th>Contadores</th>
+<th>Tipos de respuesta</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<p>DO NOT EDIT ABOVE THIS LINE - PLEASE ADD NOTES BELOW</p></article><div class="related"><h3>Elementos relacionados</h3><div class="chips"><a class="chip chip-incident" style="--c:#ffd166" href="generated_pages/incidents/.html"></a><a class="chip chip-technique" style="--c:#ff3b5c" href="generated_pages/techniques/T0151.html">T0151</a></div></div><div class="pager"><a class="backbtn" href="../../red.html">← Volver a Rojo · Operaciones</a></div></main>
+<script src="../../assets/app.js"></script>
+</body></html>

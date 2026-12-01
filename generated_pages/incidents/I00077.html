@@ -1,0 +1,74 @@
+<!DOCTYPE html><html lang="es"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Incidente I00077: Frentes y amigos: una investigación sobre dos redes de Twitter vinculadas a actores rusos</title><link rel="stylesheet" href="../../assets/style.css"></head>
+<body data-depth="2">
+<nav class="topnav">
+<span class="brand">⚔️ SIMULADOR DE<em>Operaciones de Desinformación</em></span>
+<a  href="../../guia.html">📖 Guía paso a paso</a>
+<a  href="../../ejercicios.html">🎯 Ejercicios</a>
+<button class="searchbtn" onclick="openSearch()">🔍 Buscar <kbd>/</kbd></button>
+</nav>
+<div class="search-overlay" id="sover" hidden>
+  <div class="sbox"><input id="sinput" placeholder="Buscar técnicas, contramedidas, incidentes…" autocomplete="off">
+  <div id="sresults"></div></div>
+</div>
+<main class="wrap"><div class="crumb"><a href="../../index.html">Inicio</a> › <a href="../../incidents.html">Incidentes</a> › <span>I00077</span></div><header class="detail-head"><div><span class="badge" style="--c:#ffd166">I00077</span></div><h1>Frentes y amigos: una investigación sobre dos redes de Twitter vinculadas a actores rusos</h1></header><article class="content"><h1>Incidente I00077: Frentes y amigos: una investigación sobre dos redes de Twitter vinculadas a actores rusos</h1>
+<p><strong>*Resumen</strong><i>"El 23 de febrero de 2021, Twitter anunció la eliminación de dos redes vinculadas a actores rusos, que había compartido con el Observatorio de Internet de Stanford el 12 de febrero. La primera red, que llamaremos Red 1, "puede vincularse de manera confiable a actores estatales rusos", según Twitter. Consistía en dos tipos de cuentas: cuentas que afirmaban estar ubicadas en Siria y cuentas que difundían mensajes anti-OTAN. Muchas de estas cuentas eran marionetas que afirmaban ser individuos que no existen, o fachadas mediáticas falsas”.</I></p>
+<p><strong>*incident type</strong>:</p>
+<p><strong>*Year started</strong></p>
+<p><strong>*Countries</strong>,</p>
+<p><strong>*Found via</strong></p>
+<p><strong>*Date added</strong></p>
+<table>
+<thead>
+<tr>
+<th>Referencia</th>
+<th>Fecha de publicación</th>
+<th>Autores</th>
+<th>Org</th>
+<th>Archivo</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://stacks.stanford.edu/file/druid:jv674ss6714/russia_twitter_takedown_feb_23_2021.pdf">https://stacks.stanford.edu/file/druid:jv674ss6714/russia_twitter_takedown_feb_23_2021.pdf</a></td>
+<td>2021/02/23</td>
+<td>Renée DiResta, Shelby Grossman</td>
+<td>Observatorio de Internet de Stanford</td>
+<td><a href="https://web.archive.org/web/20231227044952/https://stacks.stanford.edu/file/druid:jv674ss6714/russia_twitter_takedown_feb_23_2021.pdf">https://web.archive.org/web/20231227044952/https://stacks.stanford.edu/file/druid:jv674ss6714/russia_twitter_takedown_feb_23_2021.pdf</a></td>
+</tr>
+</tbody>
+</table>
+<table>
+<thead>
+<tr>
+<th>Técnica</th>
+<th>Descripción dada para este incidente.</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="../../generated_pages/techniques/T0097.103.html">T0097.103 Persona activista</a></td>
+<td><i>"La parte de Siria de la red [de cuentas no auténticas atribuidas a Rusia] incluía cuentas adicionales de títeres. Una de ellas afirmaba ser una defensora de los derechos de los homosexuales en Siria. Varios dijeron que eran periodistas sirios. Otra cuenta, @SophiaHammer3, dijo que nació en Siria pero que actualmente vive en Londres. "Me gusta la historia y la política. Lucho por la justicia”. Los usuarios de Twitter habían observado previamente que Sophia probablemente era una marioneta”.</i><br><br> Este comportamiento coincide con T0097.103: Persona activista porque la cuenta se presenta como una defensa de una causa política, en este caso los derechos de los homosexuales.<br><br> Los indicadores técnicos de Twitter permitieron a sus analistas afirmar que estas cuentas estaban “vinculadas de manera confiable con actores estatales rusos”, lo que significa que las personas presentadas fueron completamente inventadas (T0143.002: Persona fabricada); Estas cuentas no son defensores legítimos de los derechos de los homosexuales ni periodistas, son activos controlados por Rusia que publica narrativas beneficiosas para su agenda.</td>
+</tr>
+<tr>
+<td><a href="../../generated_pages/techniques/T0097.202.html">T0097.202 Persona del medio de noticias</a></td>
+<td><i>"Dos cuentas [en la segunda red de cuentas eliminadas por Twitter] parecen haber sido operadas por Oriental Review y la Strategic Culture Foundation, respectivamente. Oriental Review se anuncia a sí misma como un "sitio de código abierto para el libre pensamiento", aunque comercializa teorías de conspiración extravagantes y publica contenido firmado por personas falsas. Los investigadores y periodistas de investigación del Stanford Internet Observatory han notado previamente la presencia de contenido firmado por falsos "reporteros" vinculados al frente vinculado al GRU Inside Syria Media Center, publicado en Oriental Review”.</i><br><br> En un esfuerzo por hacer que las historias de Oriental Review parecieran más creíbles, los actores de amenazas crearon periodistas falsos y fingieron que escribieron los artículos en su sitio web (también conocido como “los firmaron”). (T0097.202: Persona del medio de noticias, T0143.002: Persona fabricada).</td>
+</tr>
+<tr>
+<td><a href="../../generated_pages/techniques/T0143.001.html">T0143.001 Persona auténtica</a></td>
+<td><i>"La cuenta más grande [en la red de cuentas no auténticas atribuidas a Rusia] tenía 11.542 seguidores, pero sólo 8 tenían más de 1.000 seguidores y 11 tenían menos de diez. Las cuentas en conjunto tuvieron solo 79.807 interacciones en todo el corpus de tweets, y parecen haber estado vinculadas a las operaciones principalmente a través de indicadores técnicos en lugar de amplificación o conversación entre ellas. Algunas de las biografías de las cuentas en el conjunto afirman ser periodistas. Dos perfiles, pertenecientes a un activista estadounidense y a un académico ruso, eran definitivamente personas reales; no tenemos suficiente visibilidad de los indicadores técnicos que llevaron a su inclusión en la red y por lo tanto no los incluimos en nuestra discusión”.</i><br><br> En este ejemplo, el Observatorio de Internet de Stanford ha recibido datos sobre dos redes que, según Twitter, mostraban signos de estar afiliadas a la Agencia de Investigación de Internet (IRA) de Rusia. Dos cuentas investigadas por Stanford eran personas reales que presentaban sus personajes auténticos, coincidiendo con T0143.001: Persona auténtica.<br><br> Stanford no tenía acceso a los indicadores técnicos que asociaban estas cuentas con la IRA, por lo que no incluyeron datos asociados con estas cuentas para su evaluación. Los analistas con acceso a los registros de la plataforma pueden descubrir indicadores de comportamiento sospechoso en cuentas que presentan personas auténticas, utilizando métodos de atribución que no están disponibles para los analistas que trabajan con datos de fuente abierta.</td>
+</tr>
+<tr>
+<td><a href="../../generated_pages/techniques/T0143.002.html">T0143.002 Persona fabricada</a></td>
+<td><i>"Dos cuentas [en la segunda red de cuentas eliminadas por Twitter] parecen haber sido operadas por Oriental Review y la Strategic Culture Foundation, respectivamente. Oriental Review se anuncia a sí misma como un "sitio de código abierto para el libre pensamiento", aunque comercializa teorías de conspiración extravagantes y publica contenido firmado por personas falsas. Los investigadores y periodistas de investigación del Stanford Internet Observatory han notado previamente la presencia de contenido firmado por falsos "reporteros" vinculados al frente vinculado al GRU Inside Syria Media Center, publicado en Oriental Review”.</i><br><br> En un esfuerzo por hacer que las historias de Oriental Review parecieran más creíbles, los actores de amenazas crearon periodistas falsos y fingieron que escribieron los artículos en su sitio web (también conocido como “los firmaron”). (T0097.202: Persona del medio de noticias, T0143.002: Persona fabricada).</td>
+</tr>
+<tr>
+<td><a href="../../generated_pages/techniques/T0144.001.html">T0144.001 Persona presente en todas las plataformas</a></td>
+<td><i>"Aproximadamente un tercio de las cuentas suspendidas [en la red de cuentas no auténticas atribuidas a Rusia] tuitearon principalmente sobre Siria, en inglés, ruso y árabe; muchas cuentas tuitearon en los tres idiomas. Los temas que estas cuentas impulsaron serán familiares para cualquiera que haya estudiado las operaciones de información rusas, abiertas o encubiertas, sobre Siria: <br> <br>- Elogiar el papel de Rusia en Siria; afirmar que Rusia estaba matando terroristas en Siria y resaltar la ayuda humanitaria de Rusia. <br>- Criticar el papel de Turquía y Estados Unidos en Siria; afirmar que Estados Unidos mató a civiles en Siria <br>- Criticar a los Cascos Blancos y afirmar que trabajaron con occidentales para crear escenas que pareciera que el gobierno sirio usó armas químicas <br><br> “Las dos cuentas más destacadas de Siria fueron @Syria_FreeNews y @PamSpenser. <br><br> “@Syria_FreeNews tenía 20.505 seguidores y se creó el 6 de abril de 2017. La biografía de la cuenta decía “Información exclusiva sobre los eventos de los países de Medio Oriente y África del Norte. Últimas noticias de la escena.””</i><br><br> Este comportamiento coincide con T0097.202: Persona del medio de noticias porque la cuenta @Syrira_FreeNews se presentó como un medio de noticias en su nombre, biografía y marca, en todos los sitios web en los que se había establecido la persona (T0144.001: Persona presentada en todas las plataformas). Los indicadores técnicos de Twitter les permitieron atribuir que la cuenta “puede estar vinculada de manera confiable a actores estatales rusos”. Por ello podemos afirmar que la persona es enteramente fabricada (T0143.002: Persona fabricada); Este no es un medio de comunicación legítimo que proporciona información sobre Siria, es un activo controlado por Rusia que publica narrativas beneficiosas para su agenda.</td>
+</tr>
+</tbody>
+</table>
+<p>DO NOT EDIT ABOVE THIS LINE - PLEASE ADD NOTES BELOW</p></article><div class="related"><h3>Elementos relacionados</h3><div class="chips"><a class="chip chip-incident" style="--c:#ffd166" href="generated_pages/incidents/.html"></a></div></div><div class="pager"><a class="backbtn" href="../../incidents.html">← Volver a Incidentes</a></div></main>
+<script src="../../assets/app.js"></script>
+</body></html>

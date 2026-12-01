@@ -1,0 +1,78 @@
+<!DOCTYPE html><html lang="es"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Técnica T0151.008: Plataforma de microblogging</title><link rel="stylesheet" href="../../assets/style.css"></head>
+<body data-depth="2">
+<nav class="topnav">
+<span class="brand">⚔️ SIMULADOR DE<em>Operaciones de Desinformación</em></span>
+<a  href="../../guia.html">📖 Guía paso a paso</a>
+<a  href="../../ejercicios.html">🎯 Ejercicios</a>
+<button class="searchbtn" onclick="openSearch()">🔍 Buscar <kbd>/</kbd></button>
+</nav>
+<div class="search-overlay" id="sover" hidden>
+  <div class="sbox"><input id="sinput" placeholder="Buscar técnicas, contramedidas, incidentes…" autocomplete="off">
+  <div id="sresults"></div></div>
+</div>
+<main class="wrap"><div class="crumb"><a href="../../index.html">Inicio</a> › <a href="../../red.html">Rojo · Operaciones</a> › <span>T0151.008</span></div><header class="detail-head"><div><span class="badge" style="--c:#ff3b5c">T0151.008</span></div><h1>Plataforma de microblogging</h1></header><article class="content"><h1>Técnica T0151.008: Plataforma de microblogging</h1>
+<p><strong>Resumen</strong>:Ejemplos de plataformas de microblogging incluyen TikTok, Threads, Bluesky, Mastodon, QQ, Tumblr y X (anteriormente Twitter).<br><br>Las plataformas de microblogging permiten a los usuarios crear cuentas, que pueden configurar para presentarse ante otros usuarios de la plataforma. Por lo general, esto implica establecer imágenes de cuenta y presentar una persona.<br><br>Las cuentas de plataformas de microblogging pueden publicar contenido de texto breve junto con los medios.<br><br>El contenido publicado en las plataformas se agrega en diferentes feeds y se presenta al usuario. Los feeds típicos incluyen contenido publicado por otras cuentas que el usuario sigue y contenido promocionado por el algoritmo de recomendación de contenido patentado de la plataforma. Los usuarios también pueden buscar o utilizar hashtags para descubrir contenido nuevo.<br><br>Mastodon es un software descentralizado de código abierto que permite a cualquiera crear su propia plataforma de microblogging que puede comunicarse con otras plataformas dentro del "fediverso" (similar a cómo diferentes plataformas de correo electrónico pueden enviarse correos electrónicos entre sí). Meta's Threads es una plataforma de microblogging que puede interactuar con la diversidad.</p>
+<p><strong>Táctica</strong>:TA07 Seleccionar canales y oportunidades<br><br><strong>Técnica madre</strong>T0151 Activo de alojamiento de comunidad digital</p>
+<table>
+<thead>
+<tr>
+<th>Técnica asociada</th>
+<th>Descripción</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<table>
+<thead>
+<tr>
+<th>Incidente</th>
+<th>Descripciones dadas para este incidente.</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="../../generated_pages/incidents/I00097.html">Informe I00097: No sólo algoritmos</a></td>
+<td><i>Este informe explora el papel de cuatro sistemas (sistemas de recomendación, sistemas de moderación de contenido, sistemas de aprobación de anuncios y sistemas de gestión de anuncios) en la creación de riesgos en torno a los trastornos alimentarios.<br><br>[...]<br><br>Los sistemas de recomendación de contenido pueden crear riesgos. Creamos y preparamos cuentas "falsas" para australianos de 16 años y descubrimos que algunos sistemas de recomendación promueven contenido a favor de los trastornos alimentarios entre los niños.<br><br>Específicamente: en TikTok, el 0% del contenido recomendado se clasificó como contenido a favor de los trastornos alimentarios; En Instagram, el 23% del contenido recomendado se clasificó como contenido a favor de los trastornos alimentarios; En X, el 67% del contenido recomendado se clasificó como contenido a favor de los trastornos alimentarios (y, de manera inquietante, otro 13% mostraba imágenes de autolesión).</i><br><br>Algoritmos de recomendación de contenido desarrollados por Instagram (T0151.001: Plataforma de redes sociales, T0153.006: Algoritmo de recomendación de contenido) y X (T0151.008: Plataforma de microblogging, T0153.006: Recomendación de contenido Algorithm) promovió contenido dañino en una cuenta que se presentaba como un australiano de 16 años.</td>
+</tr>
+<tr>
+<td><a href="../../generated_pages/incidents/I00113.html">I00113 Dentro del sombrío mundo de la desinformación por encargo en Kenia</a></td>
+<td>Los investigadores de Mozilla examinaron las operaciones de influencia dirigidas a ciudadanos kenianos en Twitter en 2021, proporcionando “una ventana sombría a la floreciente y oscura industria de los influencers de Twitter para contratación política aquí en Kenia” y dando una idea de la puesta en funcionamiento de las operaciones:<br><br><i>En nuestras entrevistas con uno de los influencers, nos informaron sobre las tácticas ágiles que utilizan para organizarse y evitar la detección. Por ejemplo, a la hora de realizar la campaña los influencers se añadirían a un grupo de Whatsapp. Aquí recibieron instrucciones sobre qué publicar, qué hashtags usar, con qué tweets interactuar y a quién dirigirse. Sincronizar los tweets también fue increíblemente importante para ellos. Es lo que les permite lograr su objetivo de convertirse en tendencia en Twitter y ganar amplificación.<br><br>[...]<br><br>Nos revelaron que quienes participan en el ejercicio reciben un pago aproximado de entre 10 y 15 dólares por participar en tres campañas por día. La ejecución de cada campaña implica tuitear sobre los hashtags del día hasta que aparecen en la sección de tendencias de Twitter. Además, algunas personas han logrado alcanzar el nivel de anticipo y ganar alrededor de $250 por mes. Su trabajo es asegurarse de que las campañas se ejecuten día a día con diferentes hashtags.</i><br><br>Se utilizó una cuenta M-PESA (T0148.002: Activo de cuenta bancaria, T0148.001: Plataforma de banca en línea) para pagar a los participantes de la campaña.<br><br>Los participantes se organizaron en grupos de WhatsApp (T0129.005: Coordinar en redes cifradas/cerradas, T0151.007: Chat Broadcast Group, T0151.004: Chat Platform), en el que planearon cómo hacer que el contenido de la campaña fuera tendencia en Twitter (T0121: Manipulate Platform Algorithm, T0151.008: Microblogging Platform).</td>
+</tr>
+<tr>
+<td><a href="../../generated_pages/incidents/I00120.html">¿I00120 factcheckUK o fakecheckUK? Reinventar la facción política como verificador de hechos imparcial</a></td>
+<td>Antes de las elecciones del Reino Unido de 2019, durante un debate de líderes, el Partido Conservador cambió el nombre de su cuenta "Prensa de la sede de la campaña conservadora" a "FactCheckUK":<br><br><i>La noche del 19 de noviembre de 2019 se celebró el primero de los tres debates de líderes en ITV, que comenzó a las 8 p. m. y duró una hora. El actual primer ministro y líder de los conservadores, Boris Johnson, se enfrentó al líder del Partido Laborista, Jeremy Corbyn. Mucha gente habrá estado viendo el debate en vivo, pero una buena proporción lo estaba “observando” (es decir, ¿“convulsionando”?) a través de Twitter. Esto es algo que he hecho en el pasado para ciertos programas. En algunos casos simplemente no puedo mirar ni escuchar, pero puedo leer, y en otros casos, el comentario es mucho más interesante y entretenido de lo que jamás será el programa en sí. Éste, para mí, es uno de esos casos. Pero muy rápidamente, todas las miradas se centraron en una cuenta de tamaño modesto con el identificador @CCHQPress. Es la abreviatura de Prensa de la sede de la campaña conservadora. Según su (¡actual!) biografía de Twitter, tienen su sede en Westminster y brindan “fragmentos de noticias y comentarios del CCHQ” a sus 75.000 seguidores.<br><br>Es decir, hasta unos minutos de iniciado el debate.<br><br>De repente, como una persona que se quita la ropa de calle para revelar una nueva y siniestra identidad debajo, @CCHQPress se despojó abruptamente de su nombre, el logotipo conservador azul, la pancarta de Boris Johnson y la descripción biográfica. Momentos después, se había reinventado por completo.<br><br>El banner morado estaba adornado con una fuente blanca que decía “ ✓ factcheckUK [con un subtítulo “DE CCQH”]”.<br><br>La foto de perfil coincidente era una marca blanca en un círculo morado. La biografía se actualizó a: "Verificación de hechos sobre el trabajo de CCHQ". Y el nombre ahora dice factcheckUK, con la habitual marca de validación azul (o blanca según la configuración de su teléfono) de Twitter todavía después</i><br><br>En este ejemplo, una cuenta de red social verificada existente en Twitter se reutilizó para presentarse de manera no auténtica como un servicio de verificación de datos (T0151.008: Plataforma de microblogging, T0150.003: Activo preexistente, T0146.003: Cuenta verificada Activo, T0097.203: Persona de la organización de verificación de hechos, T0143.002: Persona fabricada).</td>
+</tr>
+<tr>
+<td><a href="../../generated_pages/incidents/I00125.html">I00125 La Agencia</a></td>
+<td>En 2014, actores de amenazas atribuidos a Rusia difundieron la falsa narrativa de que una planta química local había filtrado vapores tóxicos. Este informe analiza aspectos de la operación:<br><br><i>El engaño [de la fuga de la planta química] fue sólo uno de una ola de ataques similares durante la segunda mitad del año pasado. El 13 de diciembre, dos meses después de que un puñado de casos de ébola en Estados Unidos provocaran un pánico menor en los medios, muchas de las mismas cuentas de Twitter utilizadas para difundir el engaño de Columbian Chemicals comenzaron a publicar sobre un brote de ébola en Atlanta. [...] Una vez más, la atención al detalle fue notable, lo que sugiere una enorme cantidad de esfuerzo. Un vídeo de YouTube mostraba a un equipo de trabajadores médicos vestidos con trajes protectores transportando a una víctima desde el aeropuerto. El reciente sencillo de Beyoncé, “7/11”, sonó de fondo, un aparente intento de establecer la contemporaneidad del video. Un camión en el estacionamiento lucía el logotipo del Aeropuerto Internacional Hartsfield-Jackson de Atlanta.</i><br><br>Las cuentas que anteriormente se presentaban como locales de Luisiana fueron reutilizadas para su uso en una campaña diferente, esta vez presentándose como locales de Atlanta, un lugar a más de 500 millas de Luisiana y en una zona horaria diferente (T0146: Activo de cuenta, T0097.101: Persona local, T0143.002: Persona fabricada, T0151.008: Plataforma de microblogging, T0150.004: Activo reutilizado). <br><br>Se creó un vídeo que parecía respaldar la narrativa de la campaña (T0087: Desarrollar contenido basado en vídeo), prestando gran atención a los pequeños detalles que hacían que el vídeo pareciera más legítimo.</td>
+</tr>
+<tr>
+<td><a href="../../generated_pages/incidents/I00129.html">I00129 Condenado a tres años de prisión el adolescente que hackeó las cuentas de Twitter de Joe Biden y Bill Gates</a></td>
+<td><i>Un hacker de 18 años que logró una gran violación en 2020, infiltrándose en varias cuentas de Twitter de alto perfil para solicitar transacciones de bitcoins, acordó cumplir tres años de prisión por sus acciones.<br><br>Graham Ivan Clark, de Florida, tenía 17 años en el momento del ataque en julio, durante el cual se hizo cargo de varias cuentas importantes, incluidas las de Joe Biden, Bill Gates y Kim Kardashian West.<br><br>Una vez que accedió a ellas, Clark tuiteó un enlace a una dirección de bitcoin y escribió "¡todos los bitcoins enviados a nuestra dirección a continuación se le devolverán duplicados!" Según documentos judiciales, Clark ganó más de 100.000 dólares con el plan, que sus abogados dicen que ya ha devuelto.<br><br>Clark pudo acceder a las cuentas después de convencer a un empleado de Twitter de que trabajaba en el departamento de tecnología de la información de la empresa, según el Tampa Bay Times.</i><br><br>En este ejemplo, un actor de amenazas obtuvo acceso al portal de servicio al cliente de Twitter a través de ingeniería social (T0146.004: Activo de cuenta de administrador, T0150.005: Activo comprometido, T0151.008: Plataforma de microblogging), que utilizaron para hacerse cargo de cuentas de figuras públicas (T0146.003: Activo de cuenta verificada, T0143.003: Persona suplantada, T0150.005: Activo comprometido, T0151.008: Plataforma de microblogging).<br><br>El actor de amenazas utilizó estas cuentas comprometidas para engañar a sus seguidores para que envíen bitcoins a su billetera (T0148.009: Cartera de criptomonedas).</td>
+</tr>
+</tbody>
+</table>
+<table>
+<thead>
+<tr>
+<th>Contadores</th>
+<th>Tipos de respuesta</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<p>DO NOT EDIT ABOVE THIS LINE - PLEASE ADD NOTES BELOW</p></article><div class="related"><h3>Elementos relacionados</h3><div class="chips"><a class="chip chip-incident" style="--c:#ffd166" href="generated_pages/incidents/.html"></a><a class="chip chip-technique" style="--c:#ff3b5c" href="generated_pages/techniques/T0151.html">T0151</a></div></div><div class="pager"><a class="backbtn" href="../../red.html">← Volver a Rojo · Operaciones</a></div></main>
+<script src="../../assets/app.js"></script>
+</body></html>

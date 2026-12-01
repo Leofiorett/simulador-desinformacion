@@ -1,0 +1,82 @@
+<!DOCTYPE html><html lang="es"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Técnica T0097.103: Persona activista</title><link rel="stylesheet" href="../../assets/style.css"></head>
+<body data-depth="2">
+<nav class="topnav">
+<span class="brand">⚔️ SIMULADOR DE<em>Operaciones de Desinformación</em></span>
+<a  href="../../guia.html">📖 Guía paso a paso</a>
+<a  href="../../ejercicios.html">🎯 Ejercicios</a>
+<button class="searchbtn" onclick="openSearch()">🔍 Buscar <kbd>/</kbd></button>
+</nav>
+<div class="search-overlay" id="sover" hidden>
+  <div class="sbox"><input id="sinput" placeholder="Buscar técnicas, contramedidas, incidentes…" autocomplete="off">
+  <div id="sresults"></div></div>
+</div>
+<main class="wrap"><div class="crumb"><a href="../../index.html">Inicio</a> › <a href="../../red.html">Rojo · Operaciones</a> › <span>T0097.103</span></div><header class="detail-head"><div><span class="badge" style="--c:#ff3b5c">T0097.103</span></div><h1>Persona activista</h1></header><article class="content"><h1>Técnica T0097.103: Persona activista</h1>
+<p><strong>Resumen</strong>:Una persona con personalidad activista se presenta como activista; un individuo que hace campaña por una causa política, organiza eventos relacionados, etc.<br><br>Si bien presentarse como activista no es una indicación de comportamiento no auténtico, una operación de influencia puede tener sus narrativas amplificadas por personas que se presentan como activistas. Los actores de amenazas pueden fabricar activistas para dar la apariencia de apoyo popular a un movimiento de base en evolución (ver T0143.002: Persona fabricada, T0097.103: Persona activista).<br><br>Las personas que son activistas legítimos pueden utilizar esta persona con fines maliciosos o ser explotadas por actores de amenazas. Por ejemplo, alguien podría recibir dinero por utilizar su posición como activista para dar visibilidad a una narrativa falsa o ser engañado para que lo haga sin su conocimiento (T0143.001: Persona auténtica, T0097.103: Persona activista).</p>
+<p><strong>Táctica</strong>:TA16 Establecer legitimidad<br><br><strong>Técnica madre</strong>T0097 Persona presente</p>
+<table>
+<thead>
+<tr>
+<th>Técnica asociada</th>
+<th>Descripción</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="../../generated_pages/techniques/T0097.104.html">T0097.104 Persona hacktivista</a></td>
+<td>Los analistas deberían utilizar esta subtécnica para catalogar casos en los que un individuo se presenta como alguien involucrado en un activismo que utiliza herramientas y métodos técnicos, incluida la construcción de infraestructura técnica y la realización de operaciones cibernéticas ofensivas, para lograr sus objetivos.</td>
+</tr>
+<tr>
+<td><a href="../../generated_pages/techniques/T0097.207.html">T0097.207 Persona de ONG</a></td>
+<td>Las personas con personalidad activista podrán presentarse como parte de una ONG.</td>
+</tr>
+<tr>
+<td><a href="../../generated_pages/techniques/T0097.208.html">T0097.208 Persona de causa social</a></td>
+<td>Los analistas deben utilizar esta subtécnica para catalogar los casos en los que una cuenta en línea se presenta como una publicación de contenido relacionado con una causa social particular, sin presentarse como un individuo.</td>
+</tr>
+</tbody>
+</table>
+<table>
+<thead>
+<tr>
+<th>Incidente</th>
+<th>Descripciones dadas para este incidente.</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="../../generated_pages/incidents/I00069.html">I00069 Uncharmed: Desenredando las operaciones APT42 de Irán</a></td>
+<td><I>"En marzo de 2023, APT42 [actor de ciberespionaje patrocinado por el estado iraní] envió un correo electrónico de phishing con una invitación falsa a Google Meet, supuestamente enviada en nombre de Mona Louri, una persona probablemente falsa aprovechada por APT42, que afirmaba ser una activista e investigadora de derechos humanos. Al ingresar, al usuario se le presentó una página falsa de Google Meet y se le pidió que ingresara sus credenciales, que posteriormente se enviaron a la atacantes”.</i><br><br>En este ejemplo, APT42, un actor de ciberespionaje patrocinado por el estado iraní, creó una cuenta que se presentaba como un activista de derechos humanos (T0097.103: Persona activista) y un investigador (T0097.107: Persona investigador). Los analistas afirman que era probable que la persona fuera fabricada (T0143.002: Persona fabricada)</td>
+</tr>
+<tr>
+<td><a href="../../generated_pages/incidents/I00077.html">I00077 Frentes y amigos: una investigación sobre dos redes de Twitter vinculadas a actores rusos</a></td>
+<td><i>"La parte de Siria de la red [de cuentas no auténticas atribuidas a Rusia] incluía cuentas adicionales de títeres. Una de ellas afirmaba ser una defensora de los derechos de los homosexuales en Siria. Varios dijeron que eran periodistas sirios. Otra cuenta, @SophiaHammer3, dijo que nació en Siria pero que actualmente vive en Londres. "Me gusta la historia y la política. Lucho por la justicia”. Los usuarios de Twitter habían observado previamente que Sophia probablemente era una marioneta”.</i><br><br> Este comportamiento coincide con T0097.103: Persona activista porque la cuenta se presenta como una defensa de una causa política, en este caso los derechos de los homosexuales.<br><br> Los indicadores técnicos de Twitter permitieron a sus analistas afirmar que estas cuentas estaban “vinculadas de manera confiable con actores estatales rusos”, lo que significa que las personas presentadas fueron completamente inventadas (T0143.002: Persona fabricada); Estas cuentas no son defensores legítimos de los derechos de los homosexuales ni periodistas, son activos controlados por Rusia que publica narrativas beneficiosas para su agenda.</td>
+</tr>
+<tr>
+<td><a href="../../generated_pages/incidents/I00080.html">I00080 Cientos de cuentas de propaganda dirigidas a Irán y Qatar han sido eliminadas de Facebook</a></td>
+<td><i>"Un ejemplo de una cuenta de reportero falsa dirigida a estadounidenses es "Jenny Powell", una autodenominada periodista, voluntaria y activista ambiental radicada en Washington. A primera vista, la línea de tiempo de Twitter de Powell parece pertenecer a una reportera joven y entusiasta que amplifica sus intereses. Pero su foto de perfil es una imagen de archivo y muchos de sus enlaces van a sitios de propaganda.<br><br> "Powell, que se unió a la plataforma apenas el mes pasado, comparte enlaces a historias de los principales medios de comunicación estadounidenses, retuitea noticias locales sobre Washington, DC y promueve periódicamente contenidos de The Foreign Code y The Economy Club. Otras cuentas de periodistas falsas se comportaron de manera similar a Powell y tenían descripciones genéricas. Una de las cuentas, de un Bruce López falso en Luisiana, tiene una biografía que lo describe como “Viajero corresponsal (sustantivo) (verbo de enlace) (sustantivo/verbo/adjetivo)”, lo que parece revelar la fórmula utilizada para escribir biografías de Twitter para las cuentas”.</i><br><br> La cuenta de Jenny Powel utilizada en esta operación de influencia se presenta como periodista y activista (T0097.102: Persona periodista, T0097.103: Activista Persona, T0143.002: Persona fabricada). Este ejemplo muestra cómo los actores de amenazas pueden seguir fácilmente una plantilla para presentar una persona fabricada a su público objetivo (T0144.002: Plantilla de persona).</td>
+</tr>
+<tr>
+<td><a href="../../generated_pages/incidents/I00082.html">I00082 Informe de amenazas adversas de noviembre de 2021 de Meta</a></td>
+<td><i>"[Meta] eliminó una red de cuentas en Vietnam por violar nuestra política de comportamiento no auténtico contra los informes masivos. Coordinaron el ataque a activistas y otras personas que criticaron públicamente al gobierno vietnamita y utilizaron informes falsos de diversas violaciones en un intento de eliminar a estos usuarios de nuestra plataforma. Las personas detrás de esta actividad se basaron principalmente en cuentas auténticas y duplicadas para presentar cientos (en algunos casos, miles) de quejas contra sus objetivos a través de nuestros flujos de informes de abuso.<br><br>"Muchos operadores también mantuvieron cuentas falsas, algunas de las cuales fueron detectadas y desactivadas por nuestros sistemas automatizados, para hacerse pasar por sus objetivos y luego poder denunciar las cuentas legítimas como falsas. Con frecuencia cambiaban el género y el nombre de sus cuentas falsas para parecerse al individuo objetivo. Entre las afirmaciones más comunes en esta actividad de informes engañosos se encuentran las quejas de suplantación de identidad y, en mucho menor medida, la falta de autenticidad. La red también anunciaba servicios abusivos en sus biografías y evolucionaba constantemente sus tácticas en un intento de evadir la detección. “</i><br><br>En este ejemplo, los actores reutilizaron sus cuentas para hacerse pasar por activistas específicos (T0097.103: Persona activista, T0143.003: Persona suplantada) para denunciar falsamente las cuentas legítimas de los activistas como suplantaciones (T0124.001: Informe no violatorio). Contenido opuesto).</td>
+</tr>
+</tbody>
+</table>
+<table>
+<thead>
+<tr>
+<th>Contadores</th>
+<th>Tipos de respuesta</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<p>DO NOT EDIT ABOVE THIS LINE - PLEASE ADD NOTES BELOW</p></article><div class="related"><h3>Elementos relacionados</h3><div class="chips"><a class="chip chip-incident" style="--c:#ffd166" href="generated_pages/incidents/.html"></a><a class="chip chip-technique" style="--c:#ff3b5c" href="generated_pages/techniques/T0097.html">T0097</a></div></div><div class="pager"><a class="backbtn" href="../../red.html">← Volver a Rojo · Operaciones</a></div></main>
+<script src="../../assets/app.js"></script>
+</body></html>

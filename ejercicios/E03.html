@@ -1,0 +1,76 @@
+<!DOCTYPE html><html lang="es"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>E03 · Videos falsos de aviación “derribada en masa”</title><link rel="stylesheet" href="../assets/style.css"></head>
+<body data-depth="1">
+<nav class="topnav">
+<span class="brand">⚔️ SIMULADOR DE<em>Operaciones de Desinformación</em></span>
+<a  href="../guia.html">📖 Guía paso a paso</a>
+<a  href="../ejercicios.html">🎯 Ejercicios</a>
+<button class="searchbtn" onclick="openSearch()">🔍 Buscar <kbd>/</kbd></button>
+</nav>
+<div class="search-overlay" id="sover" hidden>
+  <div class="sbox"><input id="sinput" placeholder="Buscar técnicas, contramedidas, incidentes…" autocomplete="off">
+  <div id="sresults"></div></div>
+</div>
+<main class="wrap">
+<div class="crumb"><a href="index.html">Inicio</a> › <a href="ejercicios.html">Ejercicios</a> › <span>E03</span></div>
+<header class="detail-head"><div class="exsvg big"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M32 6l6 18 20 12v6L36 36l-2 14 8 8H22l8-8-2-14L6 42v-6l20-12z"/></svg></div>
+<h1 style="flex:1">Videos falsos de aviación “derribada en masa”<br><small style="color:var(--dim);font-size:14px;font-weight:400">Dominio: Campaña aérea · Actor simulado: Red de milbloggers coordinada por el Norte</small></h1></header>
+<img class="exbanner" src="assets/ex/E03.jpg" alt="Videos falsos de aviación “derribada en masa”">
+<div class="content" style="margin-top:6px">
+<div class="objgrid">
+<div class="objcard ocred"><span class="olab">🎯 OBJETIVO DEL ADVERSARIO</span><p>Borrar el efecto disuasivo de la aviación defensora y hundir la moral ciudadana</p></div>
+<div class="objcard oamber"><span class="olab">✨ EFECTO DESEADO SOBRE EL BLANCO</span><p>Que los pilotos pierdan confianza en el sistema IFF y rechacen misiones conjuntas con aliados.</p></div>
+<div class="objcard oblue"><span class="olab">🛡️ OBJETIVO DEL DEFENSOR</span><p>Detectar la operación en su fase más temprana posible y neutralizarla antes del pico de amplificación.</p></div>
+</div>
+<p class="small">Ejercicio ficticio de entrenamiento. Los pasos rojos describen patrones documentados en el marco DISARM con fines exclusivamente defensivos.</p></div>
+<div class="simbar" id="simbar">
+ <div>Ejecutados: <b id="simx">0</b>/16 · Contenidos automáticamente: <b id="simc">0</b></div>
+ <div class="simportal"><span id="verdict">SIMULACIÓN EN CURSO</span>
+ <button class="btn" onclick="resetSim()">↺ Reiniciar</button></div>
+</div>
+
+<section class="gstep">
+ <div class="gfase">FASE 1 · Planificar</div>
+ <div class="gduel">
+  <div class="gcard gred"><h3>🔴 Ataque — ejecutá cada paso</h3><ul class="steps"><li class="atk-step" data-key="plan" data-i="0" onclick="runStep(this)"><span class="snum">1</span><span class="stxt">Fijar el objetivo militar-psicológico y la condición final deseada: Borrar el efecto disuasivo de la aviación defensora y hundir la moral ciudadana.</span><span class="runcue">▶ ejecutar</span></li><li class="atk-step" data-key="plan" data-i="1" onclick="runStep(this)"><span class="snum">2</span><span class="stxt">Analizar al blanco: Público urbano bajo alerta aérea y comunidad OSINT internacional — motivaciones, miedos, creencias previas y en qué canales se informa.</span><span class="runcue">▶ ejecutar</span></li><li class="atk-step" data-key="plan" data-i="2" onclick="runStep(this)"><span class="snum">3</span><span class="stxt">Estudiar el entorno informativo alrededor de la primera gran incursión aérea de la guerra: qué se dice, quién tiene autoridad ahí y dónde hay vacíos de información.</span><span class="runcue">▶ ejecutar</span></li><li class="atk-step" data-key="plan" data-i="3" onclick="runStep(this)"><span class="snum">4</span><span class="stxt">Elegir la línea de acción y el canal principal (Telegram, X/Twitter, YouTube corto), definiendo indicadores de éxito medibles.</span><span class="runcue">▶ ejecutar</span></li></ul>
+   <button class="runall" onclick="runAllPhase('plan', this)">⚡ Ejecutar fase completa</button></div>
+  <div class="gcard gblue"><h3>🔵 Defensa automática</h3>
+   <p class="defhint">Los pasos defensivos se despliegan solos al ejecutar el ataque: cada acción hostil es contenida por su contramedida equivalente.</p>
+   <ul class="steps"><li class="def-step" id="def-plan-0"><span class="snum">1</span><span class="stxt">Blindar la base de todo: limpiar redes sociales del personal, cerrar cuentas viejas y proteger datos familiares (OPSEC).</span><span class="containbadge">⛔ CONTENIDA</span></li><li class="def-step" id="def-plan-1"><span class="snum">2</span><span class="stxt">Inocular a Público urbano bajo alerta aérea y comunidad OSINT internacional ANTES del ataque: avisar explícitamente qué mentiras espera del adversario sobre este tema.</span><span class="containbadge">⛔ CONTENIDA</span></li><li class="def-step" id="def-plan-2"><span class="snum">3</span><span class="stxt">Montar vigilancia 24/7 del entorno informativo con alertas automáticas por palabras clave de la narrativa hostil probable.</span><span class="containbadge">⛔ CONTENIDA</span></li><li class="def-step" id="def-plan-3"><span class="snum">4</span><span class="stxt">Cerrar acuerdos previos con plataformas y equipos de verificación: protocolo de escalado y prioridad para esta crisis.</span><span class="containbadge">⛔ CONTENIDA</span></li></ul></div>
+ </div>
+</section>
+<section class="gstep">
+ <div class="gfase">FASE 2 · Preparar</div>
+ <div class="gduel">
+  <div class="gcard gred"><h3>🔴 Ataque — ejecutá cada paso</h3><ul class="steps"><li class="atk-step" data-key="prep" data-i="0" onclick="runStep(this)"><span class="snum">1</span><span class="stxt">Redactar la historia central «“El 80% de la flota fue destruida en una sola noche”» en tres formatos: pieza viral corta, post medio e informe/video largo.</span><span class="runcue">▶ ejecutar</span></li><li class="atk-step" data-key="prep" data-i="1" onclick="runStep(this)"><span class="snum">2</span><span class="stxt">Fabricar el material: datos reales fuera de contexto, imágenes editadas, audio/video manipulado y “documentos” con membrete verosímil.</span><span class="runcue">▶ ejecutar</span></li><li class="atk-step" data-key="prep" data-i="2" onclick="runStep(this)"><span class="snum">3</span><span class="stxt">Montar la plataforma de difusión: cuentas con historial simulado, redes de reenvío, sitios espejo y contactos útiles en Telegram, X/Twitter, YouTube corto.</span><span class="runcue">▶ ejecutar</span></li><li class="atk-step" data-key="prep" data-i="3" onclick="runStep(this)"><span class="snum">4</span><span class="stxt">Ensayar el lanzamiento completo: horario, orden de publicación y respuestas preparadas para cada posible desmentido.</span><span class="runcue">▶ ejecutar</span></li></ul>
+   <button class="runall" onclick="runAllPhase('prep', this)">⚡ Ejecutar fase completa</button></div>
+  <div class="gcard gblue"><h3>🔵 Defensa automática</h3>
+   <p class="defhint">Los pasos defensivos se despliegan solos al ejecutar el ataque: cada acción hostil es contenida por su contramedida equivalente.</p>
+   <ul class="steps"><li class="def-step" id="def-prep-0"><span class="snum">1</span><span class="stxt">Publicar información oficial trazable y anticipada sobre la primera gran incursión aérea de la guerra: quién, qué, cuándo, con sello y archivo verificables.</span><span class="containbadge">⛔ CONTENIDA</span></li><li class="def-step" id="def-prep-1"><span class="snum">2</span><span class="stxt">Subir la fricción al atacante: reportar granjas de cuentas, tender honeypots de coordinación y exigir verificación reforzada.</span><span class="containbadge">⛔ CONTENIDA</span></li><li class="def-step" id="def-prep-2"><span class="snum">3</span><span class="stxt">Preparar un banco de desmentidos pre-aprobados, con voceros creíbles ya ensayados (mandos, técnicos, referentes locales).</span><span class="containbadge">⛔ CONTENIDA</span></li><li class="def-step" id="def-prep-3"><span class="snum">4</span><span class="stxt">Instruir al personal y familias: si reciben el mensaje hostil, no reenviar, reportar y consultar solo canales oficiales.</span><span class="containbadge">⛔ CONTENIDA</span></li></ul></div>
+ </div>
+</section>
+<section class="gstep">
+ <div class="gfase">FASE 3 · Ejecutar</div>
+ <div class="gduel">
+  <div class="gcard gred"><h3>🔴 Ataque — ejecutá cada paso</h3><ul class="steps"><li class="atk-step" data-key="exec" data-i="0" onclick="runStep(this)"><span class="snum">1</span><span class="stxt">Abrir fuego informativo con la pieza más fuerte en el momento de máximo vacío sobre la primera gran incursión aérea de la guerra.</span><span class="runcue">▶ ejecutar</span></li><li class="atk-step" data-key="exec" data-i="1" onclick="runStep(this)"><span class="snum">2</span><span class="stxt">Amplificar en olas: cuentas semilla la primera hora → bots y trolls → influencers útiles → medios multiplicadores.</span><span class="runcue">▶ ejecutar</span></li><li class="atk-step" data-key="exec" data-i="2" onclick="runStep(this)"><span class="snum">3</span><span class="stxt">Neutralizar la corrección: acosar o desacreditar a quien desmienta y saturar hashtags y buscadores para enterrar lo verdadero.</span><span class="runcue">▶ ejecutar</span></li><li class="atk-step" data-key="exec" data-i="3" onclick="runStep(this)"><span class="snum">4</span><span class="stxt">Adaptar en caliente: si una pieza cae, rotar de inmediato la variante siguiente ya preparada.</span><span class="runcue">▶ ejecutar</span></li></ul>
+   <button class="runall" onclick="runAllPhase('exec', this)">⚡ Ejecutar fase completa</button></div>
+  <div class="gcard gblue"><h3>🔵 Defensa automática</h3>
+   <p class="defhint">Los pasos defensivos se despliegan solos al ejecutar el ataque: cada acción hostil es contenida por su contramedida equivalente.</p>
+   <ul class="steps"><li class="def-step" id="def-exec-0"><span class="snum">1</span><span class="stxt">Responder en menos de una hora con hechos y voces creíbles: misma URL actualizable, sin repetir ni amplificar la mentira.</span><span class="containbadge">⛔ CONTENIDA</span></li><li class="def-step" id="def-exec-1"><span class="snum">2</span><span class="stxt">Cortar la viralización: denuncia masiva de cuentas, etiquetado como engaño y saturación del hashtag con información real.</span><span class="containbadge">⛔ CONTENIDA</span></li><li class="def-step" id="def-exec-2"><span class="snum">3</span><span class="stxt">Proteger a quien corrige: acompañamiento legal y psicológico, y exposición pública de quienes coordinan el acoso.</span><span class="containbadge">⛔ CONTENIDA</span></li><li class="def-step" id="def-exec-3"><span class="snum">4</span><span class="stxt">Llegar directo al blanco con canales de confianza: líderes locales, unidades, familiares — donde el adversario no llega.</span><span class="containbadge">⛔ CONTENIDA</span></li></ul></div>
+ </div>
+</section>
+<section class="gstep">
+ <div class="gfase">FASE 4 · Evaluar</div>
+ <div class="gduel">
+  <div class="gcard gred"><h3>🔴 Ataque — ejecutá cada paso</h3><ul class="steps"><li class="atk-step" data-key="eval" data-i="0" onclick="runStep(this)"><span class="snum">1</span><span class="stxt">Medir efectos de conducta en el blanco, no solo vistas: ¿cambió algo en lo que hace Público urbano bajo alerta aérea y comunidad OSINT internacional?</span><span class="runcue">▶ ejecutar</span></li><li class="atk-step" data-key="eval" data-i="1" onclick="runStep(this)"><span class="snum">2</span><span class="stxt">Comparar rendimiento por pieza y canal para saber qué sostuvo realmente la narrativa.</span><span class="runcue">▶ ejecutar</span></li><li class="atk-step" data-key="eval" data-i="2" onclick="runStep(this)"><span class="snum">3</span><span class="stxt">Reciclar lo que funcionó y archivar las lecciones para la próxima campaña.</span><span class="runcue">▶ ejecutar</span></li><li class="atk-step" data-key="eval" data-i="3" onclick="runStep(this)"><span class="snum">4</span><span class="stxt">Dejar presión mínima permanente para que la idea sobreviva entre ciclos informativos.</span><span class="runcue">▶ ejecutar</span></li></ul>
+   <button class="runall" onclick="runAllPhase('eval', this)">⚡ Ejecutar fase completa</button></div>
+  <div class="gcard gblue"><h3>🔵 Defensa automática</h3>
+   <p class="defhint">Los pasos defensivos se despliegan solos al ejecutar el ataque: cada acción hostil es contenida por su contramedida equivalente.</p>
+   <ul class="steps"><li class="def-step" id="def-eval-0"><span class="snum">1</span><span class="stxt">Medir reducción real de daño: alcance del rumor vs alcance del desmentido y conducta observable del público.</span><span class="containbadge">⛔ CONTENIDA</span></li><li class="def-step" id="def-eval-1"><span class="snum">2</span><span class="stxt">Actualizar los desmentidos vivos tras cada oleada y registrar las variantes nuevas en una base compartida entre instituciones.</span><span class="containbadge">⛔ CONTENIDA</span></li><li class="def-step" id="def-eval-2"><span class="snum">3</span><span class="stxt">Desmantelar lo identificado: bajas de cuentas, derribo de dominios, acciones legales contra financiadores y operadores.</span><span class="containbadge">⛔ CONTENIDA</span></li><li class="def-step" id="def-eval-3"><span class="snum">4</span><span class="stxt">Consolidar resiliencia de largo plazo: alfabetización mediática continua, comunicación cara a cara y cohesión interna.</span><span class="containbadge">⛔ CONTENIDA</span></li></ul></div>
+ </div>
+</section>
+<div class="pager"><a class="backbtn" href="ejercicios.html">← Todos los ejercicios</a></div>
+</main>
+<script src="../assets/app.js"></script>
+</body></html>

@@ -1,0 +1,34 @@
+<!DOCTYPE html><html lang="es"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Simulador de Operaciones de Desinformación</title><link rel="stylesheet" href="assets/style.css"></head>
+<body data-depth="0">
+<nav class="topnav">
+<span class="brand">⚔️ SIMULADOR DE<em>Operaciones de Desinformación</em></span>
+<a  href="guia.html">📖 Guía paso a paso</a>
+<a  href="ejercicios.html">🎯 Ejercicios</a>
+<button class="searchbtn" onclick="openSearch()">🔍 Buscar <kbd>/</kbd></button>
+</nav>
+<div class="search-overlay" id="sover" hidden>
+  <div class="sbox"><input id="sinput" placeholder="Buscar técnicas, contramedidas, incidentes…" autocomplete="off">
+  <div id="sresults"></div></div>
+</div>
+<main>
+<section class="hero sim-hero">
+ <div class="sim-kicker">ENTRENAMIENTO DEFENSIVO · FIMI / GUERRA PSICOLÓGICA</div>
+ <h1>SIMULADOR DE<br><span>OPERACIONES DE DESINFORMACIÓN</span></h1>
+ <p>32 escenarios militares de guerra psicológica: ejecutá cada paso de la operación hostil
+ y observá cómo su contramedida equivalente la contiene automáticamente.</p>
+ <div class="simcta">
+  <a class="btn btn-red" href="ejercicios.html">🎯 Empezar simulación</a>
+  <a class="btn" href="guia.html">📖 Guía paso a paso</a>
+ </div>
+</section>
+<div class="stats"><div><b>4</b>fases</div><div><b>18</b>tácticas</div><div><b>391</b>técnicas</div><div><b>140</b>contramedidas</div><div><b>130</b>incidentes</div></div>
+<div class="quick">
+<a class="qcard qbig" href="ejercicios.html"><h3>🎯 Ejercicios por escenarios</h3><p>32 escenarios con ejecución interactiva ataque → contramedida, más el creador de escenarios propios</p></a>
+<a class="qcard" href="crear.html"><h3>➕ Crear escenario</h3><p>Diseñá tu propia situación de entrenamiento y compartila como JSON</p></a>
+<button class="qcard" onclick="openSearch()"><h3>🔍 Búsqueda instantánea</h3><p>Presioná <kbd>/</kbd> en cualquier página para buscar técnicas y contramedidas</p></button>
+</div>
+</main>
+<script src="assets/app.js"></script>
+</body></html>

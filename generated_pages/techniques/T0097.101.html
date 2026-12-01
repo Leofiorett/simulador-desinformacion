@@ -1,0 +1,78 @@
+<!DOCTYPE html><html lang="es"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Técnica T0097.101: Persona local</title><link rel="stylesheet" href="../../assets/style.css"></head>
+<body data-depth="2">
+<nav class="topnav">
+<span class="brand">⚔️ SIMULADOR DE<em>Operaciones de Desinformación</em></span>
+<a  href="../../guia.html">📖 Guía paso a paso</a>
+<a  href="../../ejercicios.html">🎯 Ejercicios</a>
+<button class="searchbtn" onclick="openSearch()">🔍 Buscar <kbd>/</kbd></button>
+</nav>
+<div class="search-overlay" id="sover" hidden>
+  <div class="sbox"><input id="sinput" placeholder="Buscar técnicas, contramedidas, incidentes…" autocomplete="off">
+  <div id="sresults"></div></div>
+</div>
+<main class="wrap"><div class="crumb"><a href="../../index.html">Inicio</a> › <a href="../../red.html">Rojo · Operaciones</a> › <span>T0097.101</span></div><header class="detail-head"><div><span class="badge" style="--c:#ff3b5c">T0097.101</span></div><h1>Persona local</h1></header><article class="content"><h1>Técnica T0097.101: Persona local</h1>
+<p><strong>Resumen</strong>:Una persona con una personalidad local se presenta como si viviera en una geografía particular o tuviera conocimientos locales relevantes para una narrativa.<br><br>Si bien presentarse como local no es una indicación de comportamiento no auténtico, una operación de influencia puede tener sus narrativas amplificadas por personas que se presentan como locales en un área objetivo. Los actores de amenazas pueden fabricar a personas locales (T0143.002: Persona fabricada, T0097.101: Persona local) para agregar credibilidad a sus narrativas o tergiversar las opiniones reales de los lugareños en el área.<br><br>Las personas que son locales legítimos (T0143.001: Persona auténtica, T0097.101: Persona local) pueden usar su personalidad con fines maliciosos o ser explotadas por actores de amenazas. Por ejemplo, alguien podría recibir dinero por utilizar su posición como local para dar legitimidad a una narrativa falsa o ser engañado para que lo haga sin su conocimiento.</p>
+<p><strong>Táctica</strong>:TA16 Establecer legitimidad<br><br><strong>Técnica madre</strong>T0097 Persona presente</p>
+<table>
+<thead>
+<tr>
+<th>Técnica asociada</th>
+<th>Descripción</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="../../generated_pages/techniques/T0097.201.html">T0097.201 Persona de institución local</a></td>
+<td>Los analistas deben utilizar esta subtécnica para catalogar casos en los que una institución se presenta como local, como una organización de noticias local o una empresa local.</td>
+</tr>
+</tbody>
+</table>
+<table>
+<thead>
+<tr>
+<th>Incidente</th>
+<th>Descripciones dadas para este incidente.</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="../../generated_pages/incidents/I00071.html">I00071 Hacktivistas alineados con Rusia despiertan sentimientos antiucranianos en Polonia</a></td>
+<td><i>“La publicación de Telegram del 17 de agosto [2022] [que contenía una carta falsificada del Ministro de Asuntos Exteriores de Ucrania pidiendo a Polonia que cambiara el nombre de la calle Belwederska en Varsovia, la ubicación del edificio de la embajada rusa, como calle Stepan Bandera, en honor al nacionalista de extrema derecha que dirigió el ejército insurgente ucraniano durante la Segunda Guerra Mundial] también contenía capturas de pantalla de publicaciones de Facebook que aparecieron en dos cuentas de Facebook pertenecientes a los ciudadanos polacos Piotr Górka, un experto en la historia de la Fuerza Aérea Polaca, y Dariusz Walusiak, un historiador y documentalista polaco, The Górka post sugirió que apoyaba plenamente la decisión del gobierno polaco de cambiar la calle Belwederska por la calle Stepan Bandera.<br><br> “En una declaración al DFRLab, Górka dijo que se accedió a su cuenta sin su consentimiento. "Esta no es mi publicación cargada en mi página de Facebook", explicó. "Mi sitio fue pirateado hace algunos días". En el momento de la publicación, ya no se podía acceder a la publicación de Piotr Górka ni a su cuenta de Facebook.<br><br> “La publicación en la página de Facebook de Górka fue compartida por la cuenta de Facebook de Dariusz Walusiak; la cuenta también la volvió a publicar en los muros de Facebook de más de veinte usuarios de Facebook, entre ellos Adam Kalita, que actualmente trabaja en la sucursal de Cracovia del Instituto de la Memoria Nacional; Jan Kasprzyk, jefe de la Oficina para Veteranos de Guerra y Víctimas de la Opresión; y Alicja Kondraciuk, una figura pública polaca que vive en Cracovia.<br><br> “La cuenta de Facebook de Walusiak tampoco es accesible. Dado su trabajo sobre la historia y la identidad polacas, parece muy poco probable que apoye la medida Bandera; el DFRLab también se comunicó con él para hacer comentarios.<br><br> “El hecho de que la publicación de Joker DPR en Telegram incluyera capturas de pantalla de sus publicaciones en Facebook plantea una gran posibilidad de que ambas cuentas de Facebook estuvieran comprometidas y que los piratas informáticos colocaran declaraciones falsas en sus páginas que les parecerían fuera de lugar para llamar más la atención sobre los documentos falsificados”.</I><br><br> En este ejemplo, los actores de amenazas utilizaron cuentas comprometidas de historiadores polacos que tienen suficiente conocimiento relevante para opinar de manera plausible sobre el asunto. narrativa de carta falsificada (T0143.003: Persona suplantada, T0097.101: Persona local, T0097.108: Persona experta, T0146: Activo de cuenta, T0150.005: Activo comprometido, T0151.001: Plataforma de redes sociales). <br><br> Esto coincide con T0097.108: Persona experta porque la suplantación explotó las personas existentes de Górka y Walusiak como expertos en la historia polaca.</td>
+</tr>
+<tr>
+<td><a href="../../generated_pages/incidents/I00076.html">I00076 Red de cuentas de redes sociales se hace pasar por candidatos políticos estadounidenses y aprovecha los medios estadounidenses e israelíes para apoyar los intereses iraníes</a></td>
+<td><i>"Además de publicar material directamente en las redes sociales, observamos que algunas personas en la red [de cuentas no auténticas atribuidas a Irán] aprovechan los medios de comunicación impresos y en línea legítimos en los EE. UU. e Israel para promover los intereses iraníes mediante el envío de cartas, columnas de invitados y publicaciones de blogs que luego se publicaron. También identificamos personas que sospechamos que fueron fabricadas con el único propósito de enviar dichas cartas, pero que no parecen mantener cuentas en las redes sociales. Las personas afirmaron estar basadas en diferentes ubicaciones según el medios de comunicación a los que se dirigían para su presentación; por ejemplo, una persona que indicaba su ubicación como Seattle, WA en una carta enviada al Seattle Times posteriormente afirmó estar ubicada en Baytown, TX en una carta enviada a The Baytown Sun. Luego, otras cuentas de la red publicaron enlaces a algunas de estas cartas en las redes sociales”.</i><br><br> En este ejemplo, los actores fabricaron personas que vivían en áreas que estaban siendo objeto de influencia mediante el uso de cartas a periódicos locales (T0097.101: Persona local, T0143.002: Persona fabricada).</td>
+</tr>
+<tr>
+<td><a href="../../generated_pages/incidents/I00081.html">I00081 La KGB de Bielorrusia creó cuentas falsas para criticar a Polonia durante la crisis fronteriza, dice la empresa matriz de Facebook</a></td>
+<td><i>"Meta dijo que también eliminó 31 cuentas de Facebook, cuatro grupos, dos eventos y cuatro cuentas de Instagram que cree que se originaron en Polonia y estaban dirigidas a Bielorrusia e Irak. Esas cuentas supuestamente falsas se hacían pasar por inmigrantes de Medio Oriente que publicaban sobre la crisis fronteriza. Meta no vinculó las cuentas a un grupo específico.<br><br> ""Estas personas falsas afirmaron estar compartiendo sus propias experiencias negativas al intentar llegar de Bielorrusia a Polonia y publicaron sobre las difíciles vidas de los inmigrantes en Europa", dijo Meta. "También publicaron sobre las estrictas políticas antimigrantes de Polonia y la actividad neonazi antimigrantes en Polonia. También compartieron enlaces a artículos de noticias que criticaban el manejo de la crisis fronteriza por parte del gobierno bielorruso y videos fuera de la plataforma que alegaban abusos a los migrantes en Europa".</td>
+</tr>
+<tr>
+<td><a href="../../generated_pages/incidents/I00086.html">I00086 #WeAreNotSafe – Exponiendo cómo opera una red de desinformación posterior al 7 de octubre en las redes sociales israelíes</a></td>
+<td>Las cuentas que fueron identificadas como parte de “una sofisticada y extensa red coordinada que orquesta una campaña de desinformación dirigida a los espacios digitales israelíes desde el 7 de octubre de 2023” se presentaban como locales de Israel (T0097.101: Persona local):<br><br><i>“A diferencia de las cuentas falsas habituales que requieren poco esfuerzo, estas cuentas imitan meticulosamente a los jóvenes israelíes. Se destacan por los esfuerzos extraordinarios que se toman para garantizar su autenticidad, desde narrativas únicas hasta el contenido que producen. a sus interacciones aparentemente auténticas.”<I></td>
+</tr>
+<tr>
+<td><a href="../../generated_pages/incidents/I00087.html">I00087 Desafiando la verdad y la confianza: un inventario global de la manipulación organizada de las redes sociales</a></td>
+<td><i>"Otro actor que opera en China es la empresa estadounidense Devumi. La mayoría de las cuentas de Twitter administradas por Devumi se parecen a personas reales, y algunas incluso están asociadas con una especie de robo de identidad social a gran escala. Al menos 55.000 de las cuentas utilizan los nombres, fotografías de perfil, lugares de origen y otros datos personales de usuarios reales de Twitter, incluidos menores, según The New York Times (Confessore et al., 2018)).”</i><br><br>En este ejemplo, las cuentas se hicieron pasar por personas locales reales mientras difundían narrativas de operaciones (T0143.003: Persona suplantada, T0097.101: Persona local). La suplantación incluyó el robo de imágenes de perfil de cuentas legítimas (T0145.001: Copiar imágenes de cuenta).</td>
+</tr>
+</tbody>
+</table>
+<table>
+<thead>
+<tr>
+<th>Contadores</th>
+<th>Tipos de respuesta</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<p>DO NOT EDIT ABOVE THIS LINE - PLEASE ADD NOTES BELOW</p></article><div class="related"><h3>Elementos relacionados</h3><div class="chips"><a class="chip chip-incident" style="--c:#ffd166" href="generated_pages/incidents/.html"></a><a class="chip chip-technique" style="--c:#ff3b5c" href="generated_pages/techniques/T0097.html">T0097</a></div></div><div class="pager"><a class="backbtn" href="../../red.html">← Volver a Rojo · Operaciones</a></div></main>
+<script src="../../assets/app.js"></script>
+</body></html>

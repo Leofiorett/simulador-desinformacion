@@ -1,0 +1,70 @@
+<!DOCTYPE html><html lang="es"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Técnica T0097.100: persona individual</title><link rel="stylesheet" href="../../assets/style.css"></head>
+<body data-depth="2">
+<nav class="topnav">
+<span class="brand">⚔️ SIMULADOR DE<em>Operaciones de Desinformación</em></span>
+<a  href="../../guia.html">📖 Guía paso a paso</a>
+<a  href="../../ejercicios.html">🎯 Ejercicios</a>
+<button class="searchbtn" onclick="openSearch()">🔍 Buscar <kbd>/</kbd></button>
+</nav>
+<div class="search-overlay" id="sover" hidden>
+  <div class="sbox"><input id="sinput" placeholder="Buscar técnicas, contramedidas, incidentes…" autocomplete="off">
+  <div id="sresults"></div></div>
+</div>
+<main class="wrap"><div class="crumb"><a href="../../index.html">Inicio</a> › <a href="../../red.html">Rojo · Operaciones</a> › <span>T0097.100</span></div><header class="detail-head"><div><span class="badge" style="--c:#ff3b5c">T0097.100</span></div><h1>persona individual</h1></header><article class="content"><h1>Técnica T0097.100: persona individual</h1>
+<p><strong>Resumen</strong>:Esta subtécnica se puede utilizar para indicar que una entidad se presenta como un individuo. Si la persona se presenta como si tuviera una de las personas que se enumeran a continuación, entonces se deben utilizar estas subtécnicas, ya que indican tanto el tipo de persona que presentó como que la entidad se presentó como un individuo:<br><br>T0097.101: Persona local<br>T0097.102: Persona de periodista<br>T0097.103: Persona activista<br>T0097.104: Persona hacktivista<br>T0097.105: Personal militar Persona<br>T0097.106: Persona del reclutador<br>T0097.107: Persona del investigador<br>T0097.108: Persona experta<br>T0097.109: Persona pretendiente romántica<br>T0097.110: Persona oficial del partido<br>T0097.111: Persona de funcionario gubernamental<br>T0097.112: Persona de empleado gubernamental</p>
+<p><strong>Táctica</strong>:TA16 Establecer legitimidad<br><br><strong>Técnica madre</strong>T0097 Persona presente</p>
+<table>
+<thead>
+<tr>
+<th>Técnica asociada</th>
+<th>Descripción</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<table>
+<thead>
+<tr>
+<th>Incidente</th>
+<th>Descripciones dadas para este incidente.</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="../../generated_pages/incidents/I00068.html">I00068 Intento de llamada de audio deepfake dirigida a un empleado de LastPass</a></td>
+<td><i>"Si bien los informes de [...] llamadas deepfake dirigidas a empresas privadas son afortunadamente todavía raros, el propio LastPass experimentó un intento de deepfake hoy que estamos compartiendo con la comunidad en general para ayudar a crear conciencia de que esta táctica se está extendiendo y que todas las empresas deben estar alerta. En nuestro caso, un empleado recibió una serie de llamadas, mensajes de texto y al menos un mensaje de voz con un audio deepfake de un actor de amenazas que se hacía pasar por nuestro CEO a través de WhatsApp. Como el intento de comunicación estaba fuera de los canales normales de comunicación empresarial y debido Ante la sospecha del empleado sobre la presencia de muchas de las características de un intento de ingeniería social (como la urgencia forzada), nuestro empleado ignoró correctamente los mensajes e informó del incidente a nuestro equipo de seguridad interna para que pudiéramos tomar medidas para mitigar la amenaza y crear conciencia sobre la táctica tanto interna como externamente".</i><br><br> En este ejemplo, los atacantes se hicieron pasar por el director ejecutivo de LastPass (T0097.100: Persona individual, T0143.003: Suplantado Persona), apuntando a uno de sus empleados a través de WhatsApp (T0151.004: Plataforma de chat, T0155.007: Canal de comunicación cifrado) utilizando audio deepfaked (T0088.001: Desarrollo de audio generado por IA (Deepfakes)).</td>
+</tr>
+<tr>
+<td><a href="../../generated_pages/incidents/I00069.html">I00069 Uncharmed: Desenredando las operaciones APT42 de Irán</a></td>
+<td><I>“El ciclo de vida del ataque a las operaciones en la nube APT42 [actor de ciberespionaje patrocinado por el estado iraní] se puede describir en detalle de la siguiente manera:<br> <br>- “Esquemas de ingeniería social que involucran señuelos y generación de confianza, lo que incluye hacerse pasar por ONG legítimas y mantener correspondencia continua con el objetivo, que a veces dura varias semanas. <br>- El actor de amenazas se hizo pasar por conocidas organizaciones internacionales en los campos legal y de ONG y envió correos electrónicos desde dominios que vulneraban los dominios originales de ONG, por ejemplo aspenlnstitute[.]org. <br>- El Instituto Aspen se dio cuenta de este dominio falsificado y colaboró ​​con socios de la industria, incluido el bloqueo en SafeBrowsing, protegiendo así a los usuarios de Google Chrome y navegadores adicionales. <br>- Para aumentar su credibilidad, APT42 se hizo pasar por personal de alto rango que trabajaba en las organizaciones antes mencionadas al crear las personas de correo electrónico. <br>- APT42 mejoró la credibilidad de su campaña mediante el uso de material señuelo que invitaba a los objetivos a eventos y conferencias legítimos y relevantes. En un caso, el material señuelo estaba alojado en una carpeta de SharePoint controlada por el atacante, a la que sólo se podía acceder después de que la víctima introdujera sus credenciales. Mandiant no identificó elementos maliciosos en los archivos, lo que sugiere que se utilizaron únicamente para ganarse la confianza de la víctima".</I><br><br> En este ejemplo, APT42, un actor de ciberespionaje patrocinado por el estado iraní, creó un dominio haciéndose pasar por la ONG existente The Aspen Institute (T0143.003: Persona suplantada, T0097.207: NGO Persona). También aumentaron la legitimidad percibida de la suplantación hacerse pasar por empleados de alto rango de la ONG (T0097.100: Persona individual, T0143.003: Persona suplantada).</td>
+</tr>
+<tr>
+<td><a href="../../generated_pages/incidents/I00119.html">I00119 Periodista independiente publica documento de campaña de Trump pirateado por Irán a pesar de preocupaciones sobre interferencia electoral</a></td>
+<td><i>Un periodista estadounidense que dirige un boletín independiente publicó un documento [el 26 de septiembre de 2024] que parece haber sido robado de la campaña presidencial de Donald Trump: la primera publicación pública de un archivo que se cree que es parte de un expediente que, según los funcionarios federales, es parte de un esfuerzo iraní para manipular las elecciones estadounidenses [de 2024].<br><br>El documento PDF es un archivo de investigación de la oposición de 271 páginas sobre el compañero de fórmula del expresidente Donald Trump, el senador. JD Vance, republicano por Ohio.<br><br>Durante más de dos meses, los piratas informáticos que, según Estados Unidos, están vinculados con Irán, han tratado de persuadir a los medios estadounidenses para que cubran los archivos que robaron. Ningún medio mordió el anzuelo.<br><br>Pero el jueves, el reportero Ken Klippenstein, quien se autopublica en Substack después de dejar The Intercept este año, publicó uno de los archivos.<br><br>[...]<br><br>Los reporteros que recibieron los documentos describen el mismo patrón: una cuenta de AOL les envía por correo electrónico archivos, firmados por una persona que usa el nombre "Robert", quien se muestra reticente a hablar sobre su identidad o las razones para querer recibir los documentos. cobertura.<br><br>NBC News no fue parte del alcance directo de la persona de Robert, pero vio su correspondencia con un reportero en otra publicación.<br><br> Uno de los correos electrónicos de la persona de Robert visto anteriormente por NBC News incluía tres archivos PDF de gran tamaño, cada uno de los cuales correspondía a los tres finalistas reportados por Trump para vicepresidente. El archivo Vance parece ser el que Klippenstein aloja en su sitio.</i><br><br>En este ejemplo, los piratas informáticos atribuidos a Irán utilizaron la personalidad de Robert para enviar por correo electrónico a los periodistas documentos pirateados (T0146: Activo de cuenta, T0097.100: Persona individual, T0153.001: Plataforma de correo electrónico).<br><br>El periodista Ken Kippenstien utilizó su blog existente en substack para albergar un enlace para descargar el documento. (T0089: Obtener documentos privados, T0097.102: Persona de periodista, T0115: Contenido de la publicación, T0143.001: Persona auténtica, T0152.001: Plataforma de blogs, T0152.002: Activo de blog, T0150.003: Activo preexistente).</td>
+</tr>
+</tbody>
+</table>
+<table>
+<thead>
+<tr>
+<th>Contadores</th>
+<th>Tipos de respuesta</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<p>DO NOT EDIT ABOVE THIS LINE - PLEASE ADD NOTES BELOW</p></article><div class="related"><h3>Elementos relacionados</h3><div class="chips"><a class="chip chip-incident" style="--c:#ffd166" href="generated_pages/incidents/.html"></a><a class="chip chip-technique" style="--c:#ff3b5c" href="generated_pages/techniques/T0097.html">T0097</a><a class="chip chip-technique" style="--c:#ff3b5c" href="generated_pages/techniques/T0097.101.html">T0097.101</a><a class="chip chip-technique" style="--c:#ff3b5c" href="generated_pages/techniques/T0097.102.html">T0097.102</a></div></div><div class="pager"><a class="backbtn" href="../../red.html">← Volver a Rojo · Operaciones</a></div></main>
+<script src="../../assets/app.js"></script>
+</body></html>

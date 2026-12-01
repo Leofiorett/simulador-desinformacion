@@ -1,0 +1,66 @@
+<!DOCTYPE html><html lang="es"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Técnica T0153.001: Plataforma de correo electrónico</title><link rel="stylesheet" href="../../assets/style.css"></head>
+<body data-depth="2">
+<nav class="topnav">
+<span class="brand">⚔️ SIMULADOR DE<em>Operaciones de Desinformación</em></span>
+<a  href="../../guia.html">📖 Guía paso a paso</a>
+<a  href="../../ejercicios.html">🎯 Ejercicios</a>
+<button class="searchbtn" onclick="openSearch()">🔍 Buscar <kbd>/</kbd></button>
+</nav>
+<div class="search-overlay" id="sover" hidden>
+  <div class="sbox"><input id="sinput" placeholder="Buscar técnicas, contramedidas, incidentes…" autocomplete="off">
+  <div id="sresults"></div></div>
+</div>
+<main class="wrap"><div class="crumb"><a href="../../index.html">Inicio</a> › <a href="../../red.html">Rojo · Operaciones</a> › <span>T0153.001</span></div><header class="detail-head"><div><span class="badge" style="--c:#ff3b5c">T0153.001</span></div><h1>Plataforma de correo electrónico</h1></header><article class="content"><h1>Técnica T0153.001: Plataforma de correo electrónico</h1>
+<p><strong>Resumen</strong>:Gmail, iCloud Mail y Microsoft Outlook son ejemplos de plataformas de correo electrónico.<br><br>Las plataformas de correo electrónico son plataformas en línea que permiten a las personas crear cuentas que pueden usar para enviar y recibir correos electrónicos hacia y desde otras cuentas de correo electrónico.<br><br>En lugar de utilizar una plataforma de correo electrónico, los actores pueden configurar su propio dominio de correo electrónico, lo que les permite enviar y recibir correos electrónicos en un dominio personalizado.<br><br>Los analistas deben utilizar de forma predeterminada la plataforma de correo electrónico si no pueden confirmar si un correo electrónico se envió utilizando un correo electrónico operado de forma privada o a través de una cuenta en una plataforma de correo electrónico pública (por ejemplo, en situaciones en las que los analistas están codificando informes de terceros que no especifican el tipo de correo electrónico utilizado).</p>
+<p><strong>Táctica</strong>:TA07 Seleccionar canales y oportunidades<br><br><strong>Técnica madre</strong>T0153 Activo de entrega de contenido digital</p>
+<table>
+<thead>
+<tr>
+<th>Técnica asociada</th>
+<th>Descripción</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<table>
+<thead>
+<tr>
+<th>Incidente</th>
+<th>Descripciones dadas para este incidente.</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="../../generated_pages/incidents/I00119.html">I00119 Periodista independiente publica documento de campaña de Trump pirateado por Irán a pesar de preocupaciones sobre interferencia electoral</a></td>
+<td><i>Un periodista estadounidense que dirige un boletín independiente publicó un documento [el 26 de septiembre de 2024] que parece haber sido robado de la campaña presidencial de Donald Trump: la primera publicación pública de un archivo que se cree que es parte de un expediente que, según los funcionarios federales, es parte de un esfuerzo iraní para manipular las elecciones estadounidenses [de 2024].<br><br>El documento PDF es un archivo de investigación de la oposición de 271 páginas sobre el compañero de fórmula del expresidente Donald Trump, el senador. JD Vance, republicano por Ohio.<br><br>Durante más de dos meses, los piratas informáticos que, según Estados Unidos, están vinculados con Irán, han tratado de persuadir a los medios estadounidenses para que cubran los archivos que robaron. Ningún medio mordió el anzuelo.<br><br>Pero el jueves, el reportero Ken Klippenstein, quien se autopublica en Substack después de dejar The Intercept este año, publicó uno de los archivos.<br><br>[...]<br><br>Los reporteros que recibieron los documentos describen el mismo patrón: una cuenta de AOL les envía por correo electrónico archivos, firmados por una persona que usa el nombre "Robert", quien se muestra reticente a hablar sobre su identidad o las razones para querer recibir los documentos. cobertura.<br><br>NBC News no fue parte del alcance directo de la persona de Robert, pero vio su correspondencia con un reportero en otra publicación.<br><br> Uno de los correos electrónicos de la persona de Robert visto anteriormente por NBC News incluía tres archivos PDF de gran tamaño, cada uno de los cuales correspondía a los tres finalistas reportados por Trump para vicepresidente. El archivo Vance parece ser el que Klippenstein aloja en su sitio.</i><br><br>En este ejemplo, los piratas informáticos atribuidos a Irán utilizaron la personalidad de Robert para enviar por correo electrónico a los periodistas documentos pirateados (T0146: Activo de cuenta, T0097.100: Persona individual, T0153.001: Plataforma de correo electrónico).<br><br>El periodista Ken Kippenstien utilizó su blog existente en substack para albergar un enlace para descargar el documento. (T0089: Obtener documentos privados, T0097.102: Persona de periodista, T0115: Contenido de la publicación, T0143.001: Persona auténtica, T0152.001: Plataforma de blogs, T0152.002: Activo de blog, T0150.003: Activo preexistente).</td>
+</tr>
+<tr>
+<td><a href="../../generated_pages/incidents/I00121.html">I00121 Operación Sobrecarga: cómo los actores prorrusos inundan las redacciones con contenido falso y buscan desviar sus esfuerzos</a></td>
+<td><i>El aspecto único de la Operación Sobrecarga es un aluvión de correos electrónicos enviados a redacciones y verificadores de datos en toda Europa. Los autores de estos mensajes instan a los destinatarios a verificar el contenido supuestamente encontrado en línea. Las líneas de asunto del correo electrónico a menudo incluyen una incitación a verificar las afirmaciones descritas brevemente en el cuerpo del mensaje. A esto le sigue una breve lista de enlaces que dirigen a los destinatarios a publicaciones en Telegram, X o sitios web prorrusos conocidos, incluidos Pravda y Sputnik. <br><br>Hemos recopilado 221 correos electrónicos enviados a 20 organizaciones. La mayoría de las organizaciones recibieron correos electrónicos idénticos instándolos a verificar historias falsas específicas, lo que demuestra que los correos electrónicos se enviaron como parte de una campaña coordinada más amplia.<br><br>[...]<br><br>Los autores de los correos electrónicos no ocultan su intención de que el contenido falso se difunda ampliamente. En febrero de 2024, un periodista del medio alemán CORRECTIV se comunicó con el remitente de uno de los correos electrónicos y le brindó comentarios sobre las narrativas que se enviaron originalmente. CORRECTIV recibió una respuesta de la misma dirección de Gmail, inicialmente expresando respeto y confianza en la evaluación de CORRECTIV, mientras preguntaba: “¿es posible que su trabajo sea visto por la mayor cantidad de personas posible?”, indicando así claramente el objetivo de la operación.<br><br>[...]<br><br>Todos los correos electrónicos provienen de autores que se hacen pasar por ciudadanos preocupados. Todos los correos electrónicos se envían con cuentas de Gmail, lo cual es típico para uso personal. Esto dificulta identificar a las personas detrás de estos correos electrónicos, ya que cualquiera puede abrir una cuenta de Gmail de forma gratuita. Los encabezados de correo electrónico indican que los mensajes se enviaron desde la interfaz de Gmail, no desde un cliente personal que revelaría la dirección IP del remitente.</i><br><br>En este ejemplo, los actores de amenazas utilizaron cuentas de Gmail (T0146.001: Activo de cuenta gratuita, T0097.100: Persona individual, T0143.002: Persona fabricada, T0153.001: Plataforma de correo electrónico) para atacar a periodistas y verificadores de datos, con el aparente objetivo de que amplifiquen las narrativas de las operaciones a través de verificaciones de hechos.</td>
+</tr>
+</tbody>
+</table>
+<table>
+<thead>
+<tr>
+<th>Contadores</th>
+<th>Tipos de respuesta</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<p>DO NOT EDIT ABOVE THIS LINE - PLEASE ADD NOTES BELOW</p></article><div class="related"><h3>Elementos relacionados</h3><div class="chips"><a class="chip chip-incident" style="--c:#ffd166" href="generated_pages/incidents/.html"></a><a class="chip chip-technique" style="--c:#ff3b5c" href="generated_pages/techniques/T0153.html">T0153</a></div></div><div class="pager"><a class="backbtn" href="../../red.html">← Volver a Rojo · Operaciones</a></div></main>
+<script src="../../assets/app.js"></script>
+</body></html>

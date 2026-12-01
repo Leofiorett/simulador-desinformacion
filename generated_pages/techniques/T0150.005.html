@@ -1,0 +1,74 @@
+<!DOCTYPE html><html lang="es"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Técnica T0150.005: Activo comprometido</title><link rel="stylesheet" href="../../assets/style.css"></head>
+<body data-depth="2">
+<nav class="topnav">
+<span class="brand">⚔️ SIMULADOR DE<em>Operaciones de Desinformación</em></span>
+<a  href="../../guia.html">📖 Guía paso a paso</a>
+<a  href="../../ejercicios.html">🎯 Ejercicios</a>
+<button class="searchbtn" onclick="openSearch()">🔍 Buscar <kbd>/</kbd></button>
+</nav>
+<div class="search-overlay" id="sover" hidden>
+  <div class="sbox"><input id="sinput" placeholder="Buscar técnicas, contramedidas, incidentes…" autocomplete="off">
+  <div id="sresults"></div></div>
+</div>
+<main class="wrap"><div class="crumb"><a href="../../index.html">Inicio</a> › <a href="../../red.html">Rojo · Operaciones</a> › <span>T0150.005</span></div><header class="detail-head"><div><span class="badge" style="--c:#ff3b5c">T0150.005</span></div><h1>Activo comprometido</h1></header><article class="content"><h1>Técnica T0150.005: Activo comprometido</h1>
+<p><strong>Resumen</strong>:Un activo comprometido es un activo que fue creado originalmente o perteneció a otra persona u organización, pero al que un actor ha obtenido acceso sin su consentimiento.<br><br>Consulte también MITRE ATT&amp;CK T1708: Cuentas válidas.</p>
+<p><strong>Táctica</strong>:TA15 Establecer activos<br><br><strong>Técnica madre</strong>T0150 Origen del activo</p>
+<table>
+<thead>
+<tr>
+<th>Técnica asociada</th>
+<th>Descripción</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<table>
+<thead>
+<tr>
+<th>Incidente</th>
+<th>Descripciones dadas para este incidente.</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="../../generated_pages/incidents/I00066.html">I00066 La guerra online entre Qatar y Arabia Saudita</a></td>
+<td><em>"En las primeras horas del 24 de mayo de 2017, apareció una noticia en el sitio web de la agencia de noticias oficial de Qatar, QNA, informando que el emir del país, Sheikh Tamim bin Hamad al-Thani, había pronunciado un discurso sorprendente."</em> <br /> <br /><em>"[…]</em> <br /> <br /><em>"Qatar afirmó que la QNA había sido pirateada. Y dijeron que el ataque fue diseñado para difundir deliberadamente noticias falsas sobre el líder del país y su política exterior. Los qataríes culparon específicamente a los Emiratos Árabes Unidos, acusación repetida más tarde por un informe del Washington Post que citaba fuentes de inteligencia estadounidenses. Los Emiratos Árabes Unidos negaron categóricamente esos informes.</em> <br /> <br /><em>"Pero la historia del discurso del emir desató una lucha mediática. En cuestión de minutos, las cadenas de televisión sauditas y de propiedad de los Emiratos Árabes Unidos - Al Arabiya y Sky News Arabia - retomaron los comentarios atribuidos a al-Thani. Ambas redes acusaron a Qatar de financiar grupos extremistas y de desestabilizar la región".</em> <br /> <br />Este incidente demuestra cómo los actores de amenazas utilizaron un sitio web comprometido para permitir una a una narrativa no auténtica se le debe dar un nivel de credibilidad que causó importantes consecuencias políticas (T0097.202: Persona del medio de noticias, T0143.003: Persona suplantada, T0152.004: Activo del sitio web, T0150.005: Activo comprometido).</td>
+</tr>
+<tr>
+<td><a href="../../generated_pages/incidents/I00071.html">I00071 Hacktivistas alineados con Rusia despiertan sentimientos antiucranianos en Polonia</a></td>
+<td><i>“La publicación de Telegram del 17 de agosto [2022] [que contenía una carta falsificada del Ministro de Asuntos Exteriores de Ucrania pidiendo a Polonia que cambiara el nombre de la calle Belwederska en Varsovia, la ubicación del edificio de la embajada rusa, como calle Stepan Bandera, en honor al nacionalista de extrema derecha que dirigió el ejército insurgente ucraniano durante la Segunda Guerra Mundial] también contenía capturas de pantalla de publicaciones de Facebook que aparecieron en dos cuentas de Facebook pertenecientes a los ciudadanos polacos Piotr Górka, un experto en la historia de la Fuerza Aérea Polaca, y Dariusz Walusiak, un historiador y documentalista polaco, The Górka post sugirió que apoyaba plenamente la decisión del gobierno polaco de cambiar la calle Belwederska por la calle Stepan Bandera.<br><br> “En una declaración al DFRLab, Górka dijo que se accedió a su cuenta sin su consentimiento. "Esta no es mi publicación cargada en mi página de Facebook", explicó. "Mi sitio fue pirateado hace algunos días". En el momento de la publicación, ya no se podía acceder a la publicación de Piotr Górka ni a su cuenta de Facebook.<br><br> “La publicación en la página de Facebook de Górka fue compartida por la cuenta de Facebook de Dariusz Walusiak; la cuenta también la volvió a publicar en los muros de Facebook de más de veinte usuarios de Facebook, entre ellos Adam Kalita, que actualmente trabaja en la sucursal de Cracovia del Instituto de la Memoria Nacional; Jan Kasprzyk, jefe de la Oficina para Veteranos de Guerra y Víctimas de la Opresión; y Alicja Kondraciuk, una figura pública polaca que vive en Cracovia.<br><br> “La cuenta de Facebook de Walusiak tampoco es accesible. Dado su trabajo sobre la historia y la identidad polacas, parece muy poco probable que apoye la medida Bandera; el DFRLab también se comunicó con él para hacer comentarios.<br><br> “El hecho de que la publicación de Joker DPR en Telegram incluyera capturas de pantalla de sus publicaciones en Facebook plantea una gran posibilidad de que ambas cuentas de Facebook estuvieran comprometidas y que los piratas informáticos colocaran declaraciones falsas en sus páginas que les parecerían fuera de lugar para llamar más la atención sobre los documentos falsificados”.</I><br><br> En este ejemplo, los actores de amenazas utilizaron cuentas comprometidas de historiadores polacos que tienen suficiente conocimiento relevante para opinar de manera plausible sobre el asunto. narrativa de carta falsificada (T0143.003: Persona suplantada, T0097.101: Persona local, T0097.108: Persona experta, T0146: Activo de cuenta, T0150.005: Activo comprometido, T0151.001: Plataforma de redes sociales). <br><br> Esto coincide con T0097.108: Persona experta porque la suplantación explotó las personas existentes de Górka y Walusiak como expertos en la historia polaca.</td>
+</tr>
+<tr>
+<td><a href="../../generated_pages/incidents/I00101.html">I00101 Los guerreros de la desinformación pro-Putin llevan la guerra de agresión a Reddit</a></td>
+<td>Este informe analiza los cambios en el contenido publicado en las comunidades de Reddit (llamados Subreddits) después de que equipos de moderadores voluntarios son reemplazados por lo que parecen ser voces prorrusas:<br><br><i>El subreddit r/antiwar parece ser un objetivo de adquisición muy reciente. Con 12.900 miembros, no es la comunidad más grande de Reddit, pero esto la coloca directamente dentro del 5% superior de todas las comunidades en términos de membresía.<br><br>Hace tres meses, el jefe del subreddit u/democracy101 nombró un nuevo equipo de moderadores. Cualquier publicación que documente la agresión rusa en Ucrania ahora se elimina rápidamente, mientras que el foro se ha visto inundado de publicaciones sobre cómo Ucrania está perdiendo o cómo los “neoconservadores” estadounidenses destrozaron el país.<br><br>La publicación fijada por el moderador u/n0ahbody proclama: “Las personas que piden el fin de las agresiones rusas pero no las agresiones occidentales a las que Rusia está reaccionando no quieren realmente la paz”. Este usuario opina que cualquier opinión negativa sobre Rusia está “moldeada por lo que los HSH fanáticamente rusófobos quieren que usted piense”, y que Estados Unidos no se siente amenazado por sus vecinos. Rusia lo es”.<br><br>Cuando u/n0ahbody se hizo cargo del sub, el usuario publicó una diatriba vitriólica y triunfante en otro subreddit pro-Rusia con unos 33.500 miembros, r/EndlessWar. "Estamos progresando. Estamos purgando el submarino de todos los elementos NAFO y adyacentes a NAFO. Cientos de ellos han sido prohibidos en las últimas 24 horas por diversas infracciones de las reglas, por ser NAFO o adyacentes a NAFO", dijo el usuario, haciendo referencia al movimiento de memes de base proucraniano de la Organización Fella del Atlántico Norte (NAFO).<br><br>Varios antiguos usuarios han informado que, de hecho, se les ha prohibido el acceso a r/antiwar desde el cambio de moderadores. "Si este subreddit no puede estar explícitamente en contra de la invasión de Ucrania, nunca será realmente contra la guerra", escribió un usuario Halcyon_Rein, en el subreddit contra la guerra el 6 de septiembre. Luego editaron la publicación para decir: "Editar: por cierto, me prohibieron por esto 💀💀💀"</i><br><br>Nuevos moderadores se hicieron cargo de una comunidad alojada en Reddit (T0151.011: Subforo de la comunidad, T0150.005: Activo comprometido). Estos moderadores eliminaron el contenido publicado en la comunidad que favorecía a Ucrania sobre Rusia (T0146.004: Activo de cuenta de administrador, T0151.011: Subforo de la comunidad, T0124: Suprimir la oposición).</td>
+</tr>
+<tr>
+<td><a href="../../generated_pages/incidents/I00129.html">I00129 Condenado a tres años de prisión el adolescente que hackeó las cuentas de Twitter de Joe Biden y Bill Gates</a></td>
+<td><i>Un hacker de 18 años que logró una gran violación en 2020, infiltrándose en varias cuentas de Twitter de alto perfil para solicitar transacciones de bitcoins, acordó cumplir tres años de prisión por sus acciones.<br><br>Graham Ivan Clark, de Florida, tenía 17 años en el momento del ataque en julio, durante el cual se hizo cargo de varias cuentas importantes, incluidas las de Joe Biden, Bill Gates y Kim Kardashian West.<br><br>Una vez que accedió a ellas, Clark tuiteó un enlace a una dirección de bitcoin y escribió "¡todos los bitcoins enviados a nuestra dirección a continuación se le devolverán duplicados!" Según documentos judiciales, Clark ganó más de 100.000 dólares con el plan, que sus abogados dicen que ya ha devuelto.<br><br>Clark pudo acceder a las cuentas después de convencer a un empleado de Twitter de que trabajaba en el departamento de tecnología de la información de la empresa, según el Tampa Bay Times.</i><br><br>En este ejemplo, un actor de amenazas obtuvo acceso al portal de servicio al cliente de Twitter a través de ingeniería social (T0146.004: Activo de cuenta de administrador, T0150.005: Activo comprometido, T0151.008: Plataforma de microblogging), que utilizaron para hacerse cargo de cuentas de figuras públicas (T0146.003: Activo de cuenta verificada, T0143.003: Persona suplantada, T0150.005: Activo comprometido, T0151.008: Plataforma de microblogging).<br><br>El actor de amenazas utilizó estas cuentas comprometidas para engañar a sus seguidores para que envíen bitcoins a su billetera (T0148.009: Cartera de criptomonedas). de Joe Biden, Bill Gates y Kim Kardashian West.<br><br>Una vez que accedió a ellos, Clark tuiteó un enlace a una dirección de bitcoin y escribió "¡todos los bitcoins enviados a nuestra dirección a continuación se le devolverán duplicados!". Según documentos judiciales, Clark ganó más de 100.000 dólares con el plan, que sus abogados dicen que ya ha devuelto.<br><br>Clark pudo acceder a las cuentas después de convencer a un empleado de Twitter de que trabajaba en el departamento de tecnología de la información de la empresa, según el Tampa Bay Times.</i><br><br>En este ejemplo, un actor de amenazas obtuvo acceso al portal de servicio al cliente de Twitter a través de ingeniería social (T0146.004: Activo de cuenta de administrador, T0150.005: Activo comprometido, T0151.008: Plataforma de microblogging), que utilizaron para hacerse cargo de cuentas de figuras públicas (T0146.003: Activo de cuenta verificada, T0143.003: Persona suplantada, T0150.005: Activo comprometido, T0151.008: Plataforma de microblogging).<br><br>El actor de amenazas utilizó estas cuentas comprometidas para engañar a sus seguidores para que envíen bitcoins a su billetera (T0148.009: Cartera de criptomonedas).</td>
+</tr>
+</tbody>
+</table>
+<table>
+<thead>
+<tr>
+<th>Contadores</th>
+<th>Tipos de respuesta</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<p>DO NOT EDIT ABOVE THIS LINE - PLEASE ADD NOTES BELOW</p></article><div class="related"><h3>Elementos relacionados</h3><div class="chips"><a class="chip chip-incident" style="--c:#ffd166" href="generated_pages/incidents/.html"></a><a class="chip chip-technique" style="--c:#ff3b5c" href="generated_pages/techniques/T0150.html">T0150</a></div></div><div class="pager"><a class="backbtn" href="../../red.html">← Volver a Rojo · Operaciones</a></div></main>
+<script src="../../assets/app.js"></script>
+</body></html>

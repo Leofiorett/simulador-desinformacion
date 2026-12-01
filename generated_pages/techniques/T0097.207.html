@@ -1,0 +1,62 @@
+<!DOCTYPE html><html lang="es"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Técnica T0097.207: Persona de la ONG</title><link rel="stylesheet" href="../../assets/style.css"></head>
+<body data-depth="2">
+<nav class="topnav">
+<span class="brand">⚔️ SIMULADOR DE<em>Operaciones de Desinformación</em></span>
+<a  href="../../guia.html">📖 Guía paso a paso</a>
+<a  href="../../ejercicios.html">🎯 Ejercicios</a>
+<button class="searchbtn" onclick="openSearch()">🔍 Buscar <kbd>/</kbd></button>
+</nav>
+<div class="search-overlay" id="sover" hidden>
+  <div class="sbox"><input id="sinput" placeholder="Buscar técnicas, contramedidas, incidentes…" autocomplete="off">
+  <div id="sresults"></div></div>
+</div>
+<main class="wrap"><div class="crumb"><a href="../../index.html">Inicio</a> › <a href="../../red.html">Rojo · Operaciones</a> › <span>T0097.207</span></div><header class="detail-head"><div><span class="badge" style="--c:#ff3b5c">T0097.207</span></div><h1>Persona de la ONG</h1></header><article class="content"><h1>Técnica T0097.207: Persona de la ONG</h1>
+<p><strong>Resumen</strong>:Las instituciones que se presentan como una ONG (Organización No Gubernamental), una organización que brinda servicios o aboga por políticas públicas (sin estar directamente afiliada a ningún gobierno), presentan una personalidad de ONG.<br><br>Si bien presentarse como una ONG no es una indicación de comportamiento no auténtico, los actores de amenazas (como los servicios de inteligencia) suelen utilizar personas de ONG como fachada para su actividad operativa (T0143.002: Persona fabricada, T0097.207: Persona de ONG). Se crean para dar legitimidad a la operación de influencia y potencialmente infiltrar movimientos de base.<br><br>Las ONG legítimas podrían utilizar su personalidad con fines maliciosos o ser explotadas por actores de amenazas (T0143.001: Persona auténtica, T0097.207: Persona de ONG). Por ejemplo, una ONG podría recibir dinero por utilizar su posición para dar legitimidad a una narrativa falsa, o ser engañada para que lo haga sin su conocimiento.</p>
+<p><strong>Táctica</strong>:TA16 Establecer legitimidad<br><br><strong>Técnica madre</strong>T0097 Persona presente</p>
+<table>
+<thead>
+<tr>
+<th>Técnica asociada</th>
+<th>Descripción</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="../../generated_pages/techniques/T0097.103.html">T0097.103 Persona activista</a></td>
+<td>Las instituciones que se presenten como grupos de activistas también pueden presentar activistas que trabajen dentro de la organización.</td>
+</tr>
+</tbody>
+</table>
+<table>
+<thead>
+<tr>
+<th>Incidente</th>
+<th>Descripciones dadas para este incidente.</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="../../generated_pages/incidents/I00069.html">I00069 Uncharmed: Desenredando las operaciones APT42 de Irán</a></td>
+<td><I>“El ciclo de vida del ataque a las operaciones en la nube APT42 [actor de ciberespionaje patrocinado por el estado iraní] se puede describir en detalle de la siguiente manera:<br> <br>- “Esquemas de ingeniería social que involucran señuelos y generación de confianza, lo que incluye hacerse pasar por ONG legítimas y mantener correspondencia continua con el objetivo, que a veces dura varias semanas. <br>- El actor de amenazas se hizo pasar por conocidas organizaciones internacionales en los campos legal y de ONG y envió correos electrónicos desde dominios que vulneraban los dominios originales de ONG, por ejemplo aspenlnstitute[.]org. <br>- El Instituto Aspen se dio cuenta de este dominio falsificado y colaboró ​​con socios de la industria, incluido el bloqueo en SafeBrowsing, protegiendo así a los usuarios de Google Chrome y navegadores adicionales. <br>- Para aumentar su credibilidad, APT42 se hizo pasar por personal de alto rango que trabajaba en las organizaciones antes mencionadas al crear las personas de correo electrónico. <br>- APT42 mejoró la credibilidad de su campaña mediante el uso de material señuelo que invitaba a los objetivos a eventos y conferencias legítimos y relevantes. En un caso, el material señuelo estaba alojado en una carpeta de SharePoint controlada por el atacante, a la que sólo se podía acceder después de que la víctima introdujera sus credenciales. Mandiant no identificó elementos maliciosos en los archivos, lo que sugiere que se utilizaron únicamente para ganarse la confianza de la víctima".</I><br><br> En este ejemplo, APT42, un actor de ciberespionaje patrocinado por el estado iraní, creó un dominio haciéndose pasar por la ONG existente The Aspen Institute (T0143.003: Persona suplantada, T0097.207: NGO Persona). También aumentaron la legitimidad percibida de la suplantación hacerse pasar por empleados de alto rango de la ONG (T0097.100: Persona individual, T0143.003: Persona suplantada).</td>
+</tr>
+</tbody>
+</table>
+<table>
+<thead>
+<tr>
+<th>Contadores</th>
+<th>Tipos de respuesta</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<p>DO NOT EDIT ABOVE THIS LINE - PLEASE ADD NOTES BELOW</p></article><div class="related"><h3>Elementos relacionados</h3><div class="chips"><a class="chip chip-incident" style="--c:#ffd166" href="generated_pages/incidents/.html"></a><a class="chip chip-technique" style="--c:#ff3b5c" href="generated_pages/techniques/T0097.html">T0097</a></div></div><div class="pager"><a class="backbtn" href="../../red.html">← Volver a Rojo · Operaciones</a></div></main>
+<script src="../../assets/app.js"></script>
+</body></html>
